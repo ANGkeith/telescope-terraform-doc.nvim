@@ -2770,6 +2770,7 @@ azure-datalake,datarootsio,4963,module,https://github.com/datarootsio/terraform-
 azure-demo1,dabhadv92,24669,cloud,https://github.com/dabhadv92/terraform-cloud-azure-demo1,Terraform Cloud Azure Demo1-Udemy(Kalyan Reddy)
 azure-devops-agent,tonyskidmore,18726,kubernetes,https://github.com/tonyskidmore/terraform-kubernetes-azure-devops-agent,
 azure-devops-elasticpool,tonyskidmore,16176,shell,https://github.com/tonyskidmore/terraform-shell-azure-devops-elasticpool,Terraform Azure DevOps Scale Set Agent module
+azure-environment-specific,mehul-terraform,35929,modules,https://github.com/mehul-terraform/terraform-modules-azure-environment-specific,
 azure-er,bayupw,18060,equinix,https://github.com/bayupw/terraform-equinix-azure-er,"Terraform module for creating Azure Express Route via Equinix Fabric with options to create GatewaySubnet, VNG, and circuit peering."
 azure-event-hub,pagopa-dx,28206,azurerm,https://github.com/pagopa-dx/terraform-azurerm-azure-event-hub,Creates an Azure Event Hub with monitoring and network configuration
 azure-federated-identity-with-github,pagopa-dx,28207,azurerm,https://github.com/pagopa-dx/terraform-azurerm-azure-federated-identity-with-github,Sets up federated identity between Azure and GitHub for authentication
@@ -3225,6 +3226,7 @@ bigquery-dataset-iam,mineiros-io,11356,google,https://github.com/mineiros-io/ter
 bigquery-dataset-member,hiracky16,24906,google,https://github.com/hiracky16/terraform-google-bigquery-dataset-member,This Terraform module allows you to manage IAM roles for BigQuery datasets in Google Cloud Platform.
 bigquery-destination,airbytehq,20795,airbyte,https://github.com/airbytehq/terraform-airbyte-bigquery-destination,Terraform Module for Setting Up BigQuery Destination with Airbyte
 bigquery-loader-pubsub-ce,snowplow-devops,16562,google,https://github.com/snowplow-devops/terraform-google-bigquery-loader-pubsub-ce,
+bigquery-safe-start,nitta51,35922,google,https://github.com/nitta51/terraform-google-bigquery-safe-start,BigQueryの利用額が高額になることを防いで安心して利用するためのTerraformモジュール。
 bigquery-view,janjagusch,5364,google,https://github.com/janjagusch/terraform-google-bigquery-view,A Terraform module for creating BigQuery views
 bigtable,GoogleCloudPlatform,25287,google,https://github.com/GoogleCloudPlatform/terraform-google-bigtable,Create and manage Google Bigtable resources
 bigtable,JamesWoolfenden,21487,gcp,https://github.com/JamesWoolfenden/terraform-gcp-bigtable,
@@ -4977,8 +4979,8 @@ compute-forwarding-rule-masters,dcos-terraform,1595,gcp,https://github.com/dcos-
 compute-forwarding-rule-public-agents,dcos-terraform,1596,gcp,https://github.com/dcos-terraform/terraform-gcp-compute-forwarding-rule-public-agents,This module creates an GCP forwarding rule for DC/OS public agents
 compute-function-app,webstean,29633,azurerm,https://github.com/webstean/terraform-azurerm-compute-function-app,
 compute-gallery,cdornele,28196,azure,https://github.com/cdornele/terraform-azure-compute-gallery,Azure Compute Gallery - Terraform Module
-compute-gallery,libre-devops,13586,azurerm,https://github.com/libre-devops/terraform-azurerm-compute-gallery,A module used to deploy an Azure Compute Gallery
-compute-gallery-image,libre-devops,23659,azurerm,https://github.com/libre-devops/terraform-azurerm-compute-gallery-image,A module used to deploy a compute gallery image 💿
+compute-gallery,libre-devops,13586,azurerm,https://github.com/libre-devops/terraform-azurerm-compute-gallery,
+compute-gallery-image,libre-devops,23659,azurerm,https://github.com/libre-devops/terraform-azurerm-compute-gallery-image,
 compute-health-check,bootlabstech,15696,google,https://github.com/bootlabstech/terraform-google-compute-health-check,
 compute-health-check,mpaas-ai-module,32663,google,https://github.com/mpaas-ai-module/terraform-google-compute-health-check,
 compute-image,bootlabstech,14363,google,https://github.com/bootlabstech/terraform-google-compute-image,
@@ -5240,8 +5242,10 @@ container-registry,seg-way,20495,azurerm,https://github.com/segateway/terraform-
 container-registry,segateway,20641,azurerm,https://github.com/segateway/terraform-azurerm-container-registry,
 container-registry,terraform-do-modules,20242,digitalocean,https://github.com/terraform-do-modules/terraform-digitalocean-container-registry,
 container-registry,terraform-ibm-modules,20966,ibm,https://github.com/terraform-ibm-modules/terraform-ibm-container-registry,Implements IBM Container Registry namespace and retention policy
+container-registry,terraform-magalu-cloud,35930,mgc,https://github.com/terraform-magalu-cloud/terraform-mgc-container-registry,
 container-registry,terraform-mgc-modules,30365,mgc,https://github.com/terraform-mgc-modules/terraform-mgc-container-registry,
 container-registry,terraform-yacloud-modules,30308,yandex,https://github.com/terraform-yacloud-modules/terraform-yandex-container-registry,Terraform module to manage Container Registry resources within the Yandex.Cloud.
+container-registry,tf-scaleway-modules,35932,scaleway,https://github.com/tf-scaleway-modules/terraform-scaleway-container-registry,
 container-registry,tomarv2,12405,azure,https://github.com/tomarv2/terraform-azure-container-registry,Terraform module to create Azure Container Registry(ACR)
 container-registry,tomarv2,12440,google,https://github.com/tomarv2/terraform-google-container-registry,Terraform module for Google Container Registry(GCR)
 container-registry,waylew-lexis,11396,azurerm,https://github.com/waylew-lexis/terraform-azurerm-container-registry,terraform-azurerm-container-registry
@@ -8412,6 +8416,7 @@ edge-dns-zone,CyberCoreSystems,33695,akamai,https://github.com/CyberCoreSystems/
 edge-equinix,bayupw,15951,aviatrix,https://github.com/bayupw/terraform-aviatrix-edge-equinix,Terraform module to create Aviatrix Edge in Aviatrix Controller for Equinix Fabric.
 edge-on-equinix,bayupw,17861,aviatrix,https://github.com/bayupw/terraform-aviatrix-edge-on-equinix,This terraform module creates the Aviatrix Edge Gateway on Aviatrix Controller and deploys Aviatrix Edge on Equinix.
 edge-pulse,blaiseliu,32142,cloudflare,https://github.com/blaiseliu/terraform-cloudflare-edge-pulse,
+edge-services,tf-scaleway-modules,35934,scaleway,https://github.com/tf-scaleway-modules/terraform-scaleway-edge-services,
 edge-shield,utilvo,35674,cloudflare,https://github.com/utilvo/terraform-cloudflare-edge-shield,"Terraform module & Go validator for deploying Utilvo EdgeShield Cloudflare WAF ASN/CIDR rules (AS132203, AS45102, AS136907) with verified search crawler safety."
 edgeDiscoveryEC2,rhbelson,11920,5gedge,https://github.com/rhbelson/terraform-5gedge-edgeDiscoveryEC2,EDS data plane module for EC2
 edgecluster,spacegospod,24467,vcf,https://github.com/spacegospod/terraform-vcf-edgecluster,Terraform module for configuring NSX Edge Clusters in VMware Cloud Foundation
@@ -10122,6 +10127,7 @@ gdp-gim,IBM,34924,windows,https://github.com/IBM/terraform-windows-gdp-gim,Terra
 geethasri336,geethasri336,8109,azurerm,https://github.com/geethasri336/terraform-azurerm-geethasri336,public ip 
 gemini-module,peytoncasper,25301,gcp,https://github.com/peytoncasper/terraform-gcp-gemini-module,
 gemini-platform,kogunlowo123,31642,gcp,https://github.com/kogunlowo123/terraform-gcp-gemini-platform,"Terraform module for Google Gemini/Vertex AI platform with endpoints, model deployments, and feature store"
+gen-ai,tf-scaleway-modules,35928,scaleway,https://github.com/tf-scaleway-modules/terraform-scaleway-gen-ai,
 gen-files,schollii,8073,local,https://github.com/schollii/terraform-local-gen-files,Generate helm values files and other config files from terraform state
 genai-document-ingestion-rag,aws-ia,26019,aws,https://github.com/aws-ia/terraform-aws-genai-document-ingestion-rag,RAG ingestion pipeline module with Amazon OpenSearch and Bedrock
 generate-routes-to-other-vpcs,JudeQuintana,33774,aws,https://github.com/JudeQuintana/terraform-aws-generate-routes-to-other-vpcs,
@@ -13377,6 +13383,7 @@ load-balancer,terraform-az-modules,30780,azurerm,https://github.com/terraform-az
 load-balancer,terraform-do-modules,20239,digitalocean,https://github.com/terraform-do-modules/terraform-digitalocean-load-balancer,
 load-balancer,terraform-hetzner-modules,35520,hetzner,https://github.com/terraform-hetzner-modules/terraform-hetzner-load-balancer,Configure Load Balancers including their associated services and targets within Hetzner Cloud
 load-balancer,terraform-ncloud-modules,15861,ncloud,https://github.com/terraform-ncloud-modules/terraform-ncloud-load-balancer,
+load-balancer,tf-scaleway-modules,35931,scaleway,https://github.com/tf-scaleway-modules/terraform-scaleway-load-balancer,
 load-balancer,web-virtua-aws-multi-account-modules,17166,aws,https://github.com/web-virtua-aws-multi-account-modules/terraform-aws-load-balancer,
 load-balancer,zoro16,21294,hcloud,https://github.com/zoro16/terraform-hcloud-load-balancer,Terraform module to provision `Load Balancer` resources in Hetzner Cloud.
 load-balancer-classic,terraform-navercloudplatform-modules,25266,ncloud,https://github.com/terraform-navercloudplatform-modules/terraform-ncloud-load-balancer-classic,Terraform module to create load balancer resources for the classic configuration
@@ -14462,6 +14469,7 @@ mongodb,squareops,19439,kubernetes,https://github.com/squareops/terraform-kubern
 mongodb,terraform-alicloud-modules,2386,alicloud,https://github.com/alibabacloud-automation/terraform-alicloud-mongodb,Terraform module which creates MongoDB Replicate instance and other resources on Alibaba Cloud.
 mongodb,terraform-tencentcloud-modules,22233,tencentcloud,https://github.com/terraform-tencentcloud-modules/terraform-tencentcloud-mongodb,Terraform module which creates Mongodb resources on TencentCloud
 mongodb,terraform-volcenginecc-modules,35603,volcenginecc,https://github.com/terraform-volcenginecc-modules/terraform-volcenginecc-mongodb,Terraform module for volcengine/byteplus Cloud Control (cc)
+mongodb,tf-scaleway-modules,35925,scaleway,https://github.com/tf-scaleway-modules/terraform-scaleway-mongodb,
 mongodb,toluna-terraform,10506,aws,https://github.com/toluna-terraform/terraform-aws-mongodb,Integrating MongoDB Atlas with AWS infra
 mongodb,yky-labs,17360,kubernetes,https://github.com/yky-labs/terraform-kubernetes-mongodb,Terraform module to install MongoDB.
 mongodb-atlas,bootlabstech-m,35819,aws,https://github.com/bootlabstech-m/terraform-aws-mongodb-atlas,
@@ -16003,6 +16011,7 @@ observability,oracle-terraform-modules,20856,oci,https://github.com/oracle-terra
 observability,tedilabs,14586,aws,https://github.com/tedilabs/terraform-aws-observability,
 observability,terraform-ibm-modules,21232,ibm,https://github.com/terraform-ibm-modules/terraform-ibm-observability,"Creates observability instances in IBM Cloud Activity Tracker, IBM Log Analysis, and IBM Cloud Monitoring"
 observability,terraform-stackit-modules,35499,stackit,https://github.com/terraform-stackit-modules/terraform-stackit-observability,
+observability,tf-scaleway-modules,35935,scaleway,https://github.com/tf-scaleway-modules/terraform-scaleway-observability,
 observability-agents,terraform-ibm-modules,19451,ibm,https://github.com/terraform-ibm-modules/terraform-ibm-observability-agents,Deploys the Log Analysis agent and Cloud Monitoring agents to a cluster
 observability-instances,terraform-ibm-modules,16668,ibm,https://github.com/terraform-ibm-modules/terraform-ibm-observability-instances,"Deploys services for Log Analysis, Activity Tracker, Monitoring, and Cloud Logs"
 observability-platform-tenant,ministryofjustice,22180,aws,https://github.com/ministryofjustice/terraform-aws-observability-platform-tenant,Observability Platform Tenant Terraform Module
@@ -16190,6 +16199,7 @@ opensearch,paybilldev,31060,aws,https://github.com/paybilldev/terraform-aws-open
 opensearch,squareops,26448,aws,https://github.com/squareops/terraform-aws-opensearch,"Terraform AWS OpenSearch module automates the deployment and management of OpenSearch clusters, ensuring optimal performance and security on AWS."
 opensearch,terraform-aws-modules,23801,aws,https://github.com/terraform-aws-modules/terraform-aws-opensearch,Terraform module to create AWS OpenSearch resources 🇺🇦 
 opensearch,tf-cloud-modules,15034,aiven,https://github.com/tf-cloud-modules/terraform-aiven-opensearch,Aiven Opensearch Terraform module
+opensearch,tf-scaleway-modules,35927,scaleway,https://github.com/tf-scaleway-modules/terraform-scaleway-opensearch,
 opensearch,toluna-terraform,17667,aws,https://github.com/toluna-terraform/terraform-aws-opensearch,OpenSearch module
 opensearch,trussworks,14450,aws,https://github.com/trussworks/terraform-aws-opensearch,A module that spins up an OpenSearch cluster.
 opensearch-cloudwatch,ION-Analytics,14170,acuris,https://github.com/ION-Analytics/terraform-acuris-opensearch-cloudwatch,
@@ -17104,6 +17114,7 @@ project,sentania-labs,30924,vcfa,https://github.com/sentania-labs/terraform-vcfa
 project,terraform-launchdarkly-modules,30884,launchdarkly,https://github.com/terraform-launchdarkly-modules/terraform-launchdarkly-project,
 project,terraform-mongodbatlas-modules,31201,mongodbatlas,https://github.com/terraform-mongodbatlas-modules/terraform-mongodbatlas-project,
 project,tf-cloud-modules,15050,aiven,https://github.com/tf-cloud-modules/terraform-aiven-project,
+project,tf-scaleway-modules,35933,scaleway,https://github.com/tf-scaleway-modules/terraform-scaleway-project,
 project,ttacon,8216,sentry,https://github.com/ttacon/terraform-sentry-project,An opinionated take on how to structure Sentry projects in terraform
 project,tylottr-iac,20457,azuredevops,https://github.com/tylottr-iac/terraform-azuredevops-project,A Terraform module used to create and manage an Azure Devops project.
 project,willianpaixao,9707,gitlab,https://github.com/willianpaixao/terraform-gitlab-project,Terraform module for Gitlab projects
@@ -17945,6 +17956,7 @@ redis,terraform-tencentcloud-modules,16262,tencentcloud,https://github.com/terra
 redis,terraform-volcenginecc-modules,35571,volcenginecc,https://github.com/terraform-volcenginecc-modules/terraform-volcenginecc-redis,Terraform module for volcengine/byteplus Cloud Control (cc)
 redis,terraform-yacloud-modules,25520,yandex,https://github.com/terraform-yacloud-modules/terraform-yandex-redis,Terraform module to manage Redis resources within the Yandex.Cloud
 redis,tf-cloud-modules,14926,aiven,https://github.com/tf-cloud-modules/terraform-aiven-redis,Aiven Redis Terraform module
+redis,tf-scaleway-modules,35924,scaleway,https://github.com/tf-scaleway-modules/terraform-scaleway-redis,
 redis,zhangwk1,13455,alicloud,https://github.com/zhangwk1/terraform-alicloud-redis,Terraform module which creates Redis instance and other resources on Alibaba Cloud.
 redis-azure,squareops,20698,azurerm,https://github.com/squareops/terraform-azurerm-redis-azure,"Azure Cache for Redis is a managed caching service provided by Microsoft Azure, designed to enhance application performance through efficient data caching."
 redis-bigkeys-monitoring,AckeeCZ,10401,kubernetes,https://github.com/AckeeCZ/terraform-kubernetes-redis-bigkeys-monitoring,Created Kubernetes Pod to parse output of Redis --bigkeys command and submits the metrics to Google Cloud Monitoring.
@@ -19505,6 +19517,7 @@ sa-queue,bootlabstech,19013,azurerm,https://github.com/bootlabstech/terraform-az
 sa1,monbostest,13034,azurerm,https://github.com/monbostest/terraform-azurerm-sa1,This module will help to create a storage account
 saWorkSample,renemartinezb86,2229,AWS,https://github.com/renemartinezb86/terraform-AWS-saWorkSample,
 saas,yindia,23070,opta,https://github.com/yindia/terraform-opta-saas,Maintaining opta terraform module for personal use
+saascity-launch-check,nyyhao,35923,null,https://github.com/nyyhao/terraform-null-saascity-launch-check,"OpenTofu & Terraform module that audits SaaS landing page launch readiness (HTTPS, HTTP status, Open Graph tags, robots.txt, sitemap.xml)."
 sabirstorage,jksabir,22628,azure,https://github.com/jksabir/terraform-azure-sabirstorage,
 sadiqs3,alqamasadiq,11414,aws,https://github.com/alqamasadiq/terraform-aws-sadiqs3,
 sae,terraform-alicloud-modules,12685,alicloud,https://github.com/alibabacloud-automation/terraform-alicloud-sae,Terraform Module for creating SAE resources on Alibaba Cloud.
@@ -20107,6 +20120,7 @@ serverless,ganexcloud,15173,aws,https://github.com/ganexcloud/terraform-aws-serv
 serverless,jessiehernandez,9072,aws,https://github.com/jessiehernandez/terraform-aws-serverless,Serverless Framework IAM role creator to enable highly-secure Serverless deployments.
 serverless,salte-io,767,aws,https://github.com/salte-io/terraform-aws-serverless,Terraform Module for simplifying the deployment of Lambda Functions to API Gateway.
 serverless,scilonax,2667,aws,https://github.com/scilonax/terraform-aws-serverless,"Serverless stack with AWS lambda, Dynamodb, Cognito and so on."
+serverless,tf-scaleway-modules,35926,scaleway,https://github.com/tf-scaleway-modules/terraform-scaleway-serverless,
 serverless-api,JessieFrance,33004,aws,https://github.com/JessieFrance/terraform-aws-serverless-api,
 serverless-api,imrozzoha,32123,aws,https://github.com/imrozzoha/terraform-aws-serverless-api,"Terraform module for AWS serverless API — API Gateway + Lambda + IAM with CORS, rate limiting, and optional SES"
 serverless-api,mcozd,15805,aws,https://github.com/mcozd/terraform-aws-serverless-api,
@@ -21271,6 +21285,7 @@ static-webapp,wanted-cloud,28802,azure,https://github.com/wanted-cloud/terraform
 static-website,0x6C38,18760,aws,https://github.com/0x6C38/terraform-aws-static-website,A simple terraform module for deploying a static website to AWS. Using S3 and cloudfront for caching.
 static-website,CloudPediaAI,23375,aws,https://github.com/CloudPediaAI/terraform-aws-static-website,Terraform module to create all required AWS resources to host a static website using S3 Bucket and CDN
 static-website,GeminiWind,3441,aws,https://github.com/GeminiWind/terraform-aws-static-website,Terraform module for creating a static-website using AWS S3 and AWS Cloudfront & AWS Route53
+static-website,High-Trail-Studios,35937,aws,https://github.com/High-Trail-Studios/terraform-aws-static-website,
 static-website,StefanSchoof,2782,azurerm,https://github.com/StefanSchoof/terraform-azurerm-static-website,A Terraform module to activate a static website on a azure storage
 static-website,USSBA,5672,aws,https://github.com/USSBA/terraform-aws-static-website,A Terraform module for hosting static websites on AWS
 static-website,ahmedzidan,7380,aws,https://github.com/ahmedzidan/terraform-aws-static-website,
@@ -22610,6 +22625,7 @@ trainingEC2,vinodkumarkv,7181,aws,https://github.com/vinodkumarkv/terraform-aws-
 trainingTF,pavan1239,17470,azure,https://github.com/pavan1239/terraform-azure-trainingTF,
 trainingec2module,mandeepmehra,8306,aws,https://github.com/mandeepmehra/terraform-aws-trainingec2module,
 trainingec2module,simranhussain,8305,aws,https://github.com/simranhussain/terraform-aws-trainingec2module,
+transactional-email,tf-scaleway-modules,35936,scaleway,https://github.com/tf-scaleway-modules/terraform-scaleway-transactional-email,
 transfer,BorisLabs,3328,aws,https://github.com/BorisLabs/terraform-aws-transfer,Terraform Module for AWS SFTP Transfer for S3
 transfer,devopsgoat,3510,aws,https://github.com/darren-reddick/terraform-aws-transfer,Terraform Module for a custom identity provider for the AWS Transfer for SFTP service.
 transfer,mikamakusa,25358,aws,https://github.com/mikamakusa/terraform-aws-transfer,
