@@ -1364,6 +1364,7 @@ app,sebbycorp,15369,bigip,https://github.com/sebbycorp/terraform-bigip-app,terra
 app,terraform-do-modules,20670,digitalocean,https://github.com/terraform-do-modules/terraform-digitalocean-app,
 app,tsuru,31046,tsuru,https://github.com/tsuru/terraform-tsuru-app,Tsuru App Terraform Module
 app,zahiar,10573,docker,https://github.com/zahiar/terraform-docker-app,"A Terraform module that takes in a Docker Compose like config, and outputs valid Docker Compose YAML & AWS ECS Task Definition JSON."
+app-alb-lambda,guidion-digital,36010,aws,https://github.com/guidion-digital/terraform-aws-app-alb-lambda,Deploy Lambdas served via ALBs
 app-apigw-lambda,guidion-digital,32734,aws,https://github.com/guidion-digital/terraform-aws-app-apigw-lambda,Deploy API Gateways backed by Lambdas
 app-boundary,devops-rob,11293,azuread,https://github.com/devops-rob/terraform-azuread-app-boundary,This Terraform module creates an application in Azure AD for HashiCorp Boundary to use when configuring Azure OIDC authentication. 
 app-bucket,Dionatas,25957,aws,https://github.com/Dionatas/terraform-aws-app-bucket,Terraform module for storing application objects.
@@ -2354,7 +2355,7 @@ avm-ptn-hci-server-provisioner,Azure,25932,azurerm,https://github.com/Azure/terr
 avm-ptn-hubnetworking,Azure,26116,azurerm,https://github.com/Azure/terraform-azurerm-avm-ptn-hubnetworking,Terraform Azure Verified Pattern Module for Hub Networking
 avm-ptn-monitoring-amba-alz,Azure,28533,azurerm,https://github.com/Azure/terraform-azurerm-avm-ptn-monitoring-amba-alz,
 avm-ptn-network-private-link-private-dns-zones,Azure,24978,azurerm,https://github.com/Azure/terraform-azurerm-avm-ptn-network-private-link-private-dns-zones,
-avm-ptn-network-routeserver,Azure,24884,azurerm,https://github.com/Azure/terraform-azurerm-avm-ptn-network-routeserver,This is the AVM respository for the route server resource.
+avm-ptn-network-routeserver,Azure,24884,azurerm,https://github.com/Azure/terraform-azurerm-avm-ptn-network-routeserver,
 avm-ptn-odaa,Azure,26342,azurerm,https://github.com/Azure/terraform-azurerm-avm-ptn-odaa,
 avm-ptn-policyassignment,Azure,26268,azurerm,https://github.com/Azure/terraform-azurerm-avm-ptn-policyassignment,
 avm-ptn-subscription-service-health-alerts,Azure,35482,azurerm,https://github.com/Azure/terraform-azurerm-avm-ptn-subscription-service-health-alerts,
@@ -2962,6 +2963,7 @@ backup,umotif-public,6581,aws,https://github.com/umotif-public/terraform-aws-bac
 backup,web-virtua-oci-multi-account-modules,19584,oci,https://github.com/web-virtua-oci-multi-account-modules/terraform-oci-backup,
 backup,zsvs,19458,aws,https://github.com/zsvs/terraform-aws-backup,Terraform AWS Backup module
 backup-automation,iadminiserversupport,35038,aws,https://github.com/iadminiserversupport/terraform-aws-backup-automation,
+backup-baseline,oreondev,36014,aws,https://github.com/oreondev/terraform-aws-backup-baseline,
 backup-container-storage-account,microsoftexpert,34654,azurerm,https://github.com/microsoftexpert/terraform-azurerm-backup-container-storage-account,
 backup-dr,GoogleCloudPlatform,21207,google,https://github.com/GoogleCloudPlatform/terraform-google-backup-dr,Deploy Backup and DR appliances
 backup-job-starter,KazuyaMiyagi,9512,aws,https://github.com/KazuyaMiyagi/terraform-aws-backup-job-starter,
@@ -3180,6 +3182,7 @@ bedrock-kb-aurora,Robyt96,29546,aws,https://github.com/Robyt96/terraform-aws-bed
 bedrock-knowledge-base,kn47ytv9mv,35324,aws,https://github.com/kn47ytv9mv/terraform-aws-bedrock-knowledge-base,
 bedrock-knowledge-base,pmikus,35760,aws,https://github.com/pmikus/terraform-aws-bedrock-knowledge-base,Terraform module creates a AWS Bedrock Knowledge base with structured vector store KB
 bedrock-model-invocation-logging,Flaconi,30157,aws,https://github.com/Flaconi/terraform-aws-bedrock-model-invocation-logging,Terraform module for Amazon Bedrock Model invocation logging configuration
+bedrock-observability,fizz,36016,aws,https://github.com/fizz/terraform-aws-bedrock-observability,
 bedrock-platform,kogunlowo123,31584,aws,https://github.com/kogunlowo123/terraform-aws-bedrock-platform,"AWS Bedrock Terraform module with knowledge bases, agents, guardrails, and OpenSearch Serverless"
 bedrock-spend-limit,fizz,35549,aws,https://github.com/fizz/terraform-aws-bedrock-spend-limit,
 bedrock-user,peytoncasper,24868,aws,https://github.com/peytoncasper/terraform-aws-bedrock-user,
@@ -3480,6 +3483,8 @@ bvault,codectl,35253,azure,https://github.com/codectl/terraform-azure-bvault,
 bymorning,bymorning,35711,aws,https://github.com/bymorning/terraform-aws-bymorning,
 byoc,earthly,25137,aws,https://github.com/earthly/terraform-aws-byoc,Deploy Earthly BYOC infrastructure using Terraform
 byoc,streamx-dev,30302,alicloud,https://github.com/streamx-dev/terraform-alicloud-byoc,
+byoc-onboarding,ClickHouse,36009,aws,https://github.com/ClickHouse/terraform-aws-byoc-onboarding,ClickHouse Cloud BYOC onboarding for AWS: Terraform module that creates the IAM roles ClickHouse Cloud uses to manage BYOC infrastructure in your account.
+byoc-onboarding,ClickHouse,36025,google,https://github.com/ClickHouse/terraform-google-byoc-onboarding,"ClickHouse Cloud BYOC onboarding for Google Cloud: Terraform module that creates the service account, IAM roles and APIs ClickHouse Cloud needs in your project."
 byoc-setup,littlehorse-cloud,29159,google,https://github.com/littlehorse-cloud/terraform-google-byoc-setup,
 byoc-setup,littlehorse-cloud,29392,azure,https://github.com/littlehorse-cloud/terraform-azure-byoc-setup,
 byoc-setup,littlehorse-cloud,29406,aws,https://github.com/littlehorse-cloud/terraform-aws-byoc-setup,
@@ -6224,6 +6229,7 @@ dlm-lifecycle-policies,julien-langlois,4502,aws,https://github.com/julien-langlo
 dlm-role,limitusus,8997,aws,https://github.com/limitusus/terraform-aws-dlm-role,Data Lifecycle Manager (DLM) role
 dlmautosnapshot,JamesWoolfenden,1954,aws,https://github.com/JamesWoolfenden/terraform-aws-dlmautosnapshot,Automates snapshots using the new DLM policy support in AWS and Terraform
 dlq,genstackio,8004,aws,https://github.com/genstackio/terraform-aws-dlq,Terraform module to create AWS SNS+SQS+S3 resources to handle Dead Letter Queue (DLQ)
+dmarc-reports,45squaredLLC,36018,aws,https://github.com/45squaredLLC/terraform-aws-dmarc-reports,
 dms,SevenPico,17975,aws,https://github.com/SevenPico/terraform-aws-dms,Terraform modules for provisioning and managing AWS DMS resources
 dms,cloudposse,15103,aws,https://github.com/cloudposse/terraform-aws-dms,Terraform modules for provisioning and managing AWS DMS resources
 dms,clowdhaus,10175,aws,https://github.com/terraform-aws-modules/terraform-aws-dms,Terraform module to create AWS DMS (Database Migration Service) resources 🇺🇦
@@ -9672,6 +9678,7 @@ filestore,CyberCoreSystems,35180,google,https://github.com/CyberCoreSystems/terr
 filestore,Tensho,27140,google,https://github.com/Tensho/terraform-google-filestore,Terraform module to manage Google Filestore resources
 filestore,bootlabstech,12648,google,https://github.com/bootlabstech/terraform-google-filestore,module for GCP filestore.
 filestore,mpaas-ai-module,32677,google,https://github.com/mpaas-ai-module/terraform-google-filestore,
+filestore,pankajrudrawar,36021,google,https://github.com/pankajrudrawar/terraform-google-filestore,"Terraform module for Google Cloud Filestore: NFS file shares with export options, snapshots and private services access"
 filestore,rojopolis,1561,google,https://github.com/rojopolis/terraform-google-filestore,A module to manage Google Cloud Filestore deployments until an official resource type is added to TF proper.
 filesystem,jearod,28357,azurerm,https://github.com/jearod/terraform-azurerm-filesystem,This is a a module for Terraform azurerm to create 1 linux ubuntu vm and a windows server vm with a file system interconnected betwen them
 filter,microsoftexpert,33098,aci,https://github.com/microsoftexpert/terraform-aci-filter,
@@ -11919,6 +11926,7 @@ k8s,bhvkrishna90,3864,azurerm,https://github.com/bhvkrishna90/terraform-azurerm-
 k8s,cliedeman,1734,linode,https://github.com/linode/terraform-linode-k8s,Kubernetes installer for Linode
 k8s,danangan,35024,aws,https://github.com/danangan/terraform-aws-k8s,
 k8s,dasmeta,22993,do,https://github.com/dasmeta/terraform-do-k8s,Module for k8s in DO
+k8s,drpdishant,36013,hcloud,https://github.com/drpdishant/terraform-hcloud-k8s,
 k8s,hajowieland,2675,digitalocean,https://github.com/hajowieland/terraform-digitalocean-k8s,"Terraform module for creating a Kubernetes cluster on Digital Ocean with latest available version, kubeconfig file creation and addititonal node pool."
 k8s,hajowieland,2677,azurerm,https://github.com/hajowieland/terraform-azurerm-k8s,"Terraform module for creating a Kubernetes cluster on Microsoft Azure with latest available version, kubeconfig file creation and addititonal node pool."
 k8s,hajowieland,2699,google,https://github.com/hajowieland/terraform-google-k8s,"Terraform module for creating a Kubernetes cluster on Google Cloud Platform with latest available version, kubeconfig file creation and addititonal node pool."
@@ -13574,6 +13582,7 @@ logpush-s3,Flaconi,29999,cloudflare,https://github.com/Flaconi/terraform-cloudfl
 logs,dod-iac,16983,aws,https://github.com/dod-iac/terraform-aws-logs,Creates and configures an S3 bucket for storing AWS logs.
 logs,nullstone-modules,8985,aws,https://github.com/nullstone-modules/terraform-aws-logs,
 logs,techadontech,13592,cloudwatch,https://github.com/leonmwandiringa/terraform-aws-cloudwatch-logs,
+logs,terraform-stackit-modules,36012,stackit,https://github.com/terraform-stackit-modules/terraform-stackit-logs,
 logs,transcom,29822,aws,https://github.com/transcom/terraform-aws-logs,Creates and configures an S3 bucket for storing AWS logs.
 logs,trussworks,663,aws,https://github.com/trussworks/terraform-aws-logs,Creates and configures an S3 bucket for storing AWS logs.
 logs-agent,terraform-ibm-modules,28908,ibm,https://github.com/terraform-ibm-modules/terraform-ibm-logs-agent,Terraform module to deploy the IBM Cloud Logs Agent on a Cluster
@@ -15090,6 +15099,7 @@ nac-access-policies,netascode,14156,aci,https://github.com/netascode/terraform-a
 nac-aci,netascode,19004,aci,https://github.com/netascode/terraform-aci-nac-aci,Terraform Cisco ACI Network-as-Code Module
 nac-catalystcenter,netascode,28401,catalystcenter,https://github.com/netascode/terraform-catalystcenter-nac-catalystcenter,Terraform Cisco Catalyst Center Network-as-Code Module
 nac-compute,netascode,33709,intersight,https://github.com/netascode/terraform-intersight-nac-compute,Terraform Cisco Compute Network-as-Code Module
+nac-crosswork,netascode,36017,crosswork,https://github.com/netascode/terraform-crosswork-nac-crosswork,Terraform Cisco Crosswork Network-as-Code Module
 nac-fabric-policies,netascode,14157,aci,https://github.com/netascode/terraform-aci-nac-fabric-policies,Terraform Cisco ACI Fabric Policies Module
 nac-fmc,netascode,27636,fmc,https://github.com/netascode/terraform-fmc-nac-fmc,Terraform Cisco FMC Network-as-Code Module
 nac-interface-policies,netascode,14158,aci,https://github.com/netascode/terraform-aci-nac-interface-policies,Terraform Cisco ACI Interface Policies Module
@@ -15350,6 +15360,7 @@ netapp-volume,microsoftexpert,34363,azurerm,https://github.com/microsoftexpert/t
 netapp-volume-group-oracle,microsoftexpert,34364,azurerm,https://github.com/microsoftexpert/terraform-azurerm-netapp-volume-group-oracle,
 netapp-volume-group-sap-hana,microsoftexpert,34365,azurerm,https://github.com/microsoftexpert/terraform-azurerm-netapp-volume-group-sap-hana,
 netapp-volumes,GoogleCloudPlatform,23085,google,https://github.com/GoogleCloudPlatform/terraform-google-netapp-volumes,Deploy NetApp Storage Volumes
+netapp-volumes,pankajrudrawar,36022,google,https://github.com/pankajrudrawar/terraform-google-netapp-volumes,"Terraform module for Google Cloud NetApp Volumes: storage pools, volumes, export policies and snapshot schedules"
 netbox,rhythmictech,6482,aws,https://github.com/rhythmictech/terraform-aws-netbox,
 netflow,microsoftexpert,33147,aci,https://github.com/microsoftexpert/terraform-aci-netflow,
 netgate-for-aviatrix,bayupw,12963,aws,https://github.com/bayupw/terraform-aws-netgate-for-aviatrix,Terraform AWS Module - Netgate pfSense Plus Firewall for Aviatrix
@@ -17176,10 +17187,12 @@ project,ttacon,8216,sentry,https://github.com/ttacon/terraform-sentry-project,An
 project,tylottr-iac,20457,azuredevops,https://github.com/tylottr-iac/terraform-azuredevops-project,A Terraform module used to create and manage an Azure Devops project.
 project,willianpaixao,9707,gitlab,https://github.com/willianpaixao/terraform-gitlab-project,Terraform module for Gitlab projects
 project,wisk-aero-oss,31319,gitlab,https://github.com/wisk-aero-oss/terraform-gitlab-project,
+project-baseline,oreondev,36015,google,https://github.com/oreondev/terraform-google-project-baseline,
 project-bootstrap,Atinlay,17783,google,https://github.com/Atinlay/terraform-google-project-bootstrap,Terraform module for bootstrapping personal google projects
 project-cluster,kiwicom,2627,gitlab,https://github.com/kiwicom/terraform-gitlab-project-cluster,
 project-count-instanses,blindops42,30130,yc,https://github.com/blindops42/terraform-yc-project-count-instanses,
 project-count-instanses,blindops42,30133,selectel,https://github.com/blindops42/terraform-selectel-project-count-instanses,
+project-factory,Marlinc,36020,cbws,https://github.com/Marlinc/terraform-cbws-project-factory,
 project-factory,TerraPros,27869,google,https://github.com/TerraPros/terraform-google-project-factory,"Creates an opinionated Google Cloud project by using Shared VPC, IAM, and Google Cloud APIs"
 project-factory,TerraformFoundation,27945,google,https://github.com/TerraformFoundation/terraform-google-project-factory,"Creates an opinionated Google Cloud project by using Shared VPC, IAM, and Google Cloud APIs"
 project-factory,ZachT1711,8644,google,https://github.com/ZachT1711/terraform-google-project-factory,"Opinionated Google Cloud Platform project creation and configuration with Shared VPC, IAM, APIs, etc."
@@ -21544,6 +21557,7 @@ staticwebsitepublic,shekharSamal9,23629,azurerm,https://github.com/shekharSamal9
 staticwebsitepublic,simoncrobinson12341,13233,azurerm,https://github.com/simoncrobinson12341/terraform-azurerm-staticwebsitepublic,Terraform Modules to be shared in Terraform Public Registry
 staticwebsitepublic,sonnguyen311987,17023,azurerm,https://github.com/sonnguyen311987/terraform-azurerm-staticwebsitepublic,Terraform Modules to be shared in Terraform Public Registry
 staticwebsitepublic,srinathgadalaye,19560,azurerm,https://github.com/srinathgadalaye/terraform-azurerm-staticwebsitepublic,Terraform Modules to be shared in Terraform Public Registry
+staticwebsitepublic,ssaikirann,36008,azurerm,https://github.com/ssaikirann/terraform-azurerm-staticwebsitepublic,
 staticwebsitepublic,stacksimplify,9346,azurerm,https://github.com/stacksimplify/terraform-azurerm-staticwebsitepublic,Terraform Modules to be shared in Terraform Public Registry
 staticwebsitepublic,tarunna1,23038,azurerm,https://github.com/tarunna1/terraform-azurerm-staticwebsitepublic,Terraform Modules to be shared in Terraform Public Registry
 staticwebsitepublic,techNg,21654,azurerm,https://github.com/techNg/terraform-azurerm-staticwebsitepublic,Terraform Modules to be shared in Terraform Public Registry
@@ -21715,6 +21729,7 @@ storage-bucket,kiwicom,6442,google,https://github.com/kiwicom/terraform-google-s
 storage-bucket,mineiros-io,11362,google,https://github.com/mineiros-io/terraform-google-storage-bucket,A Terraform module to deploy and manage Google Cloud Storage (GCS) buckets in Google Cloud https://cloud.google.com/gcs
 storage-bucket,nurdsoft,30910,google,https://github.com/nurdsoft/terraform-google-storage-bucket,
 storage-bucket,owlot,18485,google,https://github.com/owlot/terraform-google-storage-bucket,Terraform module for GCP storage buckets
+storage-bucket,pankajrudrawar,36024,google,https://github.com/pankajrudrawar/terraform-google-storage-bucket,"Terraform module for a Google Cloud Storage bucket with public access prevention, versioning, lifecycle rules and Autoclass"
 storage-bucket,qbeyond,17453,google,https://github.com/qbeyond/terraform-google-storage-bucket,Terraform Module to create google cloud storage
 storage-bucket,terraform-yacloud-modules,17955,yandex,https://github.com/terraform-yacloud-modules/terraform-yandex-storage-bucket,Terraform module to manage Storage (S3) resources within the Yandex.Cloud.
 storage-bucket,tomarv2,12223,google,https://github.com/tomarv2/terraform-google-storage-bucket,Terraform module for Google Storage Bucket
@@ -24319,6 +24334,7 @@ vpc-network,cto-data-infra,16849,google,https://github.com/cto-data-infra/terraf
 vpc-network,devops4me,3108,aws,https://github.com/devops4me/terraform-aws-vpc-network,Intelligently creates a redundant VPC network across availability zones with subnets gateways and routes to house any service eco-system.
 vpc-network,dflook,24708,aws,https://github.com/dflook/terraform-aws-vpc-network,Composable modules for creating AWS VPCs
 vpc-network,kogunlowo123,31650,gcp,https://github.com/kogunlowo123/terraform-gcp-vpc-network,"GCP VPC Network Terraform module with subnets, Cloud NAT, firewall rules, and Shared VPC"
+vpc-network,pankajrudrawar,36023,google,https://github.com/pankajrudrawar/terraform-google-vpc-network,"Terraform module for a Google Cloud VPC network with subnets, firewall rules, Cloud NAT and private services access"
 vpc-networks,data-platform-hq,17451,google,https://github.com/data-platform-hq/terraform-google-vpc-networks,Terraform module for managing Google Virtual Private Cloud networks
 vpc-new,holmesgulnara,27602,aws,https://github.com/holmesgulnara/terraform-aws-vpc-new,
 vpc-new,kamilakebere1078,8148,aws,https://github.com/kamilakebere1078/terraform-aws-vpc-new,
