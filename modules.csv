@@ -231,6 +231,7 @@ account-baseline,hkebao,11338,alicloud,https://github.com/hkebao/terraform-alicl
 account-baseline,priceloop,16441,aws,https://github.com/priceloop/terraform-aws-account-baseline,Baseline settings for our AWS accounts
 account-bootstrap,akw-devsecops,22288,aws,https://github.com/akw-devsecops/terraform-aws-account-bootstrap,Terraform Module to bootstrap AWS accounts
 account-bootstrap,andyscott1547,16076,aws,https://github.com/andyscott1547/terraform-aws-account-bootstrap,Terraform module to bootstrap a new AWS.
+account-bootstrap,pelotech,36109,aws,https://github.com/pelotech/terraform-aws-account-bootstrap,
 account-bootstrap,project-init,30819,aws,https://github.com/project-init/terraform-aws-account-bootstrap,
 account-contact,sudo-terraform-aws-modules,18091,aws,https://github.com/sudo-terraform-aws-modules/terraform-aws-account-contact,
 account-context,project-init,30849,aws,https://github.com/project-init/terraform-aws-account-context,
@@ -2744,6 +2745,7 @@ aztf,codycodes,29131,azurerm,https://github.com/codycodes/terraform-azurerm-aztf
 aztfmod,sjackson0109,20555,azurerm,https://github.com/sjackson0109/terraform-azurerm-aztfmod,Terraform supermodule for the Terraform platform engineering for Azure
 azure,Meydan52,13935,project,https://github.com/Meydan52/terraform-azure-mysql,
 azure,coralogix,14200,coralogix,https://github.com/coralogix/terraform-coralogix-azure,Coralogix AZURE Integrations modules for Terraform.
+azure,doitintl,36113,doit,https://github.com/doitintl/terraform-doit-azure,Terraform module for connecting Azure accounts to DoiT Cloud Intelligence (DCI)
 azure,mc-b,13094,lerncloud,https://github.com/mc-b/terraform-lerncloud-azure,LernCloud Terraform Azure Modul
 azure,namanbajaj08,6008,vm,https://github.com/namanbajaj08/terraform-vm-azure,
 azure,netskopeoss,17215,netskopebwan,https://github.com/netskopeoss/terraform-netskopebwan-azure,
@@ -5060,7 +5062,7 @@ compute-network,JAYAKUMAR-hub,11001,google,https://github.com/JAYAKUMAR-hub/terr
 compute-node-template,microsoftexpert,33152,google,https://github.com/microsoftexpert/terraform-google-compute-node-template,
 compute-region-health-check,pratik141,3886,google,https://github.com/pratik141/terraform-google-compute-region-health-check,Health Checks
 compute-skus,Azure-Terraformer,25018,azurerm,https://github.com/Azure-Terraformer/terraform-azurerm-compute-skus,
-compute-vm,iqz-systems,12323,google,https://github.com/iqz-systems/terraform-google-compute-vm,Terraform module to create a Google Compute Engine Engine with meaningful defaults.
+compute-vm,iqz-systems,12323,google,https://github.com/iqz-systems/terraform-google-compute-vm,
 compute-with-public-ip,anvibo,2254,google,https://github.com/bfrunza/terraform-google-compute-with-public-ip,
 compute_external_ip_address,ankitr-c,23996,google,https://github.com/ankitr-c/terraform-google-compute_external_ip_address,
 compute_forwarding_rule_for_target,ankitr-c,23992,google,https://github.com/ankitr-c/terraform-google-compute_forwarding_rule_for_target,
@@ -7237,7 +7239,6 @@ documentdb-cluster,goranvrbaski,6107,aws,https://github.com/goranvrbaski/terrafo
 documentdb-cluster,lablabs,3794,aws,https://github.com/lablabs/terraform-aws-documentdb-cluster,Terraform module to provision a DocumentDB cluster on AWS
 documentdb-mongodb,aws-terraform-module,26981,aws,https://github.com/aws-terraform-module/terraform-aws-documentdb-mongodb,
 documentdb-mongodb,mrnim94,24071,aws,https://github.com/mrnim94/terraform-aws-documentdb-mongodb,Install MongoDB on AWS
-doit,doitintl,36068,azure,https://github.com/doitintl/terraform-azure-doit,Terraform module for connecting Azure accounts to DoiT Cloud Intelligence (DCI)
 doit-cloudconnect,doitintl,32533,aws,https://github.com/doitintl/terraform-aws-doit-cloudconnect,It is a terraform module respository for connecting the aws account with DCI features.
 doit-support,doitintl,31049,google,https://github.com/doitintl/terraform-google-doit-support,A stack that will allow us to access your environment with read only access.
 dokku-node,DimmKirr,29553,proxmox,https://github.com/DimmKirr/terraform-proxmox-dokku-node,
@@ -10115,6 +10116,7 @@ gcloud,benjaminawd-flowdesk,27562,google,https://github.com/benjaminawd-flowdesk
 gcloud,franviera92,11673,google,https://github.com/franviera92/terraform-google-gcloud,A module for executing gcloud commands within Terraform.
 gcloud,terraform-google-modules,3537,google,https://github.com/terraform-google-modules/terraform-google-gcloud,Executes Google Cloud CLI commands within Terraform
 gcloud-kms-secure-decoder,AndrewFarley,1857,google,https://github.com/AndrewFarley/terraform-google-gcloud-kms-secure-decoder,A Terraform module to perform KMS Decoding which will prevent plaintext secrets to be in your state file
+gcp,doitintl,36112,doit,https://github.com/doitintl/terraform-doit-gcp,Terraform module for connecting a Google Cloud organization and billing account with DoiT Cloud Intelligence
 gcp,guerzon,29709,modules,https://github.com/guerzon/terraform-modules-gcp,(Live) Terraform modules I use for various engagements using Google Cloud.
 gcp,netskopeoss,17217,netskopebwan,https://github.com/netskopeoss/terraform-netskopebwan-gcp,
 gcp,suren673,21772,with,https://github.com/suren673/terraform-with-gcp,
@@ -10230,6 +10232,7 @@ ggx,corridor,32080,azurerm,https://github.com/corridor/terraform-azurerm-ggx,
 gh-actions,HappyPathway,25656,importer,https://github.com/HappyPathway/terraform-importer-gh-actions,Terraform Module
 gh-identity-provider,infrahouse,20576,aws,https://github.com/infrahouse/terraform-aws-gh-identity-provider,Module that configures GitHub OpenID connector.
 gha-admin,infrahouse,20579,aws,https://github.com/infrahouse/terraform-aws-gha-admin,"Terraform module creating admin and read-only IAM roles for GitHub Actions with OIDC trust, branch-based access control, and state management permissions. "
+gha-codebuild-runners,monfardineL,36106,aws,https://github.com/monfardineL/terraform-aws-gha-codebuild-runners,
 gha-deployer,SierraSoftworks,30027,azuread,https://github.com/SierraSoftworks/terraform-azuread-gha-deployer,
 ghes,unfunco,32135,aws,https://github.com/unfunco/terraform-aws-ghes,Terraform module for launching a GitHub Enterprise Server appliance on Amazon Web Services.
 ghost,daringway,10150,aws,https://github.com/wderezin/terraform-aws-ghost,Deployment of full stack for Content Management System.
@@ -11984,6 +11987,7 @@ k8s,cliedeman,1734,linode,https://github.com/linode/terraform-linode-k8s,Kuberne
 k8s,danangan,35024,aws,https://github.com/danangan/terraform-aws-k8s,
 k8s,dasmeta,22993,do,https://github.com/dasmeta/terraform-do-k8s,Module for k8s in DO
 k8s,drpdishant,36013,hcloud,https://github.com/drpdishant/terraform-hcloud-k8s,
+k8s,equinilet,36107,vultr,https://github.com/equinilet/terraform-vultr-k8s,
 k8s,hajowieland,2675,digitalocean,https://github.com/hajowieland/terraform-digitalocean-k8s,"Terraform module for creating a Kubernetes cluster on Digital Ocean with latest available version, kubeconfig file creation and addititonal node pool."
 k8s,hajowieland,2677,azurerm,https://github.com/hajowieland/terraform-azurerm-k8s,"Terraform module for creating a Kubernetes cluster on Microsoft Azure with latest available version, kubeconfig file creation and addititonal node pool."
 k8s,hajowieland,2699,google,https://github.com/hajowieland/terraform-google-k8s,"Terraform module for creating a Kubernetes cluster on Google Cloud Platform with latest available version, kubeconfig file creation and addititonal node pool."
@@ -16257,6 +16261,7 @@ onboarding-module,kalenarndt,15456,tfe,https://github.com/kalenarndt/terraform-t
 onboarding-org-read,stacklet,29658,aws,https://github.com/stacklet/terraform-aws-onboarding-org-read,
 oncall,c0x12c,29649,datadog,https://github.com/c0x12c/terraform-datadog-oncall,
 oncall-integration,microsoftexpert,33307,grafana,https://github.com/microsoftexpert/terraform-grafana-oncall-integration,
+oncall-serverless,Tozapid,36108,aws,https://github.com/Tozapid/terraform-aws-oncall-serverless,
 ondat-addon,ondat,12901,eksblueprints,https://github.com/ondat/terraform-eksblueprints-ondat-addon,Terraform Amazon EKS Blueprints addon to enrich stateful storage in Kubernetes.
 ondrejsika-aks,ondrejsika,20741,module,https://github.com/ondrejsika/terraform-module-ondrejsika-aks,
 ondrejsika-do-droplet,ondrejsika,7200,module,https://github.com/sikalabs/terraform-module-sikalabs-vm-do,
@@ -16455,6 +16460,7 @@ organization,mkomlaetou,24574,aws,https://github.com/mkomlaetou/terraform-aws-or
 organization,nephosolutions,16914,google,https://github.com/nephosolutions/terraform-google-organization,Bootstrap a Google Cloud Platform organization.
 organization,nishant-jain-94,3895,gitlab,https://github.com/nishant-jain-94/terraform-gitlab-organization,A Terraform Module to Provision Gitlab Resources on Gitlab Instance
 organization,nomatronio,35852,nomatron,https://github.com/nomatronio/terraform-nomatron-organization,
+organization,pelotech,36110,aws,https://github.com/pelotech/terraform-aws-organization,Pelotech opinionated aws organization setup - keep is simple
 organization,scaffoldly,9357,aws,https://github.com/scaffoldly/terraform-aws-organization,Create an AWS organization.
 organization,sweet-security,36094,aws,https://github.com/sweet-security/terraform-aws-organization,
 organization,tedilabs,24114,aws,https://github.com/tedilabs/terraform-aws-organization,
