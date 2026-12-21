@@ -1775,6 +1775,7 @@ argocd-instance,nilic,15201,helm,https://github.com/nilic/terraform-helm-argocd-
 argocd-project,project-octal,10994,kubernetes,https://github.com/project-octal/terraform-kubernetes-argocd-project,A Terraform module for creating ArgoCD Project manifests.
 argocd-project,seg-way,20499,kubernetes,https://github.com/segateway/terraform-kubernetes-argocd-project,A Terraform module for creating ArgoCD Project manifests.
 argocd-project,segateway,20628,kubernetes,https://github.com/segateway/terraform-kubernetes-argocd-project,A Terraform module for creating ArgoCD Project manifests.
+argocd-slack-app,cruxstack,36168,aws,https://github.com/cruxstack/terraform-aws-argocd-slack-app,Terraform module to deploy argocd-slack-app on AWS Lambda for Argo CD deploy and incident alerts in Slack
 argocd-stack,SolidStackCloud,30008,aws,https://github.com/SolidStackCloud/terraform-aws-argocd-stack,
 aritra-vpc,AritraDey-Dev,27099,aws,https://github.com/AritraDey-Dev/terraform-aws-aritra-vpc,"Terraform module for creating an AWS VPC with customizable subnets, routing, and Internet Gateway setup."
 ark-survival-ascended,TheSudoYT,22685,aws,https://github.com/TheSudoYT/terraform-aws-ark-survival-ascended,Terraform module for Ark Survival Ascended (ASA) Server Infrastructure on AWS
@@ -1789,10 +1790,11 @@ arshita07,arshita17,11426,aws,https://github.com/arshita17/terraform-aws-arshita
 arthaops-role,arthaops,35032,aws,https://github.com/arthaops/terraform-aws-arthaops-role,
 arthaops-role,arthaops,35033,google,https://github.com/arthaops/terraform-google-arthaops-role,
 arthaops-role,arthaops,35034,azure,https://github.com/arthaops/terraform-azure-arthaops-role,
+artie-byoc,artie-labs,36165,aws,https://github.com/artie-labs/terraform-aws-artie-byoc,
 artifact,lucardcoder,17989,gcp,https://github.com/lucardcoder/terraform-gcp-artifact,
 artifact-docker-registry,blackbird-cloud,21507,google,https://github.com/blackbird-cloud/terraform-google-artifact-docker-registry,A Terraform module which helps you create Artifact Registry repositories.
-artifact-packager,cruxstack,20230,docker,https://github.com/cruxstack/terraform-docker-artifact-packager,Terraform Module to build extractable artifacts using docker without polluting host environment. 
-artifact-packager,sgtoj,19929,docker,https://github.com/cruxstack/terraform-docker-artifact-packager,Terraform Module to build extractable artifacts using docker without polluting host environment. 
+artifact-packager,cruxstack,20230,docker,https://github.com/cruxstack/terraform-docker-artifact-packager,"Terraform module to build artifacts inside Docker and extract them, keeping the host environment clean"
+artifact-packager,sgtoj,19929,docker,https://github.com/cruxstack/terraform-docker-artifact-packager,"Terraform module to build artifacts inside Docker and extract them, keeping the host environment clean"
 artifact-pages,artifact-pages,35511,cloudflare,https://github.com/artifact-pages/terraform-cloudflare-artifact-pages,
 artifact-pages,artifact-pages,35512,aws,https://github.com/artifact-pages/terraform-aws-artifact-pages,
 artifact-reader,JamesWoolfenden,21297,gcp,https://github.com/JamesWoolfenden/terraform-gcp-artifact-reader,
@@ -4358,8 +4360,8 @@ cloudfront-logging,c0x12c,29433,aws,https://github.com/c0x12c/terraform-aws-clou
 cloudfront-logs,fmasuhr,5407,aws,https://github.com/fmasuhr/terraform-aws-cloudfront-logs,Setup to store CloudFront logs in S3 Bucket and forward them into a CloudWatch Logs group.
 cloudfront-logs,nhs-england-tools,21638,aws,https://github.com/nhs-england-tools/terraform-aws-cloudfront-logs,
 cloudfront-logs-analyzer,tx-pts-dai,31480,aws,https://github.com/tx-pts-dai/terraform-aws-cloudfront-logs-analyzer,
-cloudfront-middleware-at-edge,cruxstack,20227,aws,https://github.com/cruxstack/terraform-aws-cloudfront-middleware-at-edge,Terraform Module to deploy customizable CloudFront auth-at-edge and url-rewriter middlewares via Lambda@Edge
-cloudfront-middleware-at-edge,sgtoj,20047,aws,https://github.com/cruxstack/terraform-aws-cloudfront-middleware-at-edge,Terraform Module to deploy customizable CloudFront auth-at-edge and url-rewriter middlewares via Lambda@Edge
+cloudfront-middleware-at-edge,cruxstack,20227,aws,https://github.com/cruxstack/terraform-aws-cloudfront-middleware-at-edge,"Terraform module to deploy Lambda@Edge middleware for CloudFront, such as authentication and URL rewrites"
+cloudfront-middleware-at-edge,sgtoj,20047,aws,https://github.com/cruxstack/terraform-aws-cloudfront-middleware-at-edge,"Terraform module to deploy Lambda@Edge middleware for CloudFront, such as authentication and URL rewrites"
 cloudfront-odoo,djangoflow,23923,aws,https://github.com/djangoflow/terraform-aws-cloudfront-odoo,An opinionated  AWS CloudFront Odoo CDN 
 cloudfront-oidc-authorizer,ash-r1,10841,aws,https://github.com/ash-r1/terraform-aws-cloudfront-oidc-authorizer,AWS CloudFront OIDC Authorizer
 cloudfront-oidc-authorizer,spirius,8366,aws,https://github.com/spirius/terraform-aws-cloudfront-oidc-authorizer,AWS CloudFront OIDC Authorizer
@@ -4893,11 +4895,11 @@ cognito,web-virtua-aws-multi-account-modules,17860,aws,https://github.com/web-vi
 cognito-auth,pomo-studio,31447,aws,https://github.com/pomo-studio/terraform-aws-cognito-auth,
 cognito-auth,squidfunk,1549,aws,https://github.com/squidfunk/terraform-aws-cognito-auth,Serverless Authentication as a Service (AaaS) provider built on top of AWS Cognito
 cognito-client,7clouds-terraform-modules,16989,aws,https://github.com/7clouds-terraform-modules/terraform-aws-cognito-client,
-cognito-custom-message-sender,cruxstack,20228,aws,https://github.com/cruxstack/terraform-aws-cognito-custom-message-sender,Terraform Module to deploy customizable Cognito custom message sender serivce for SMS and email
-cognito-custom-message-sender,sgtoj,19948,aws,https://github.com/cruxstack/terraform-aws-cognito-custom-message-sender,Terraform Module to deploy customizable Cognito custom message sender serivce for SMS and email
+cognito-custom-message-sender,cruxstack,20228,aws,https://github.com/cruxstack/terraform-aws-cognito-custom-message-sender,Terraform module to deploy a custom email and SMS sender for Amazon Cognito user pools on AWS Lambda
+cognito-custom-message-sender,sgtoj,19948,aws,https://github.com/cruxstack/terraform-aws-cognito-custom-message-sender,Terraform module to deploy a custom email and SMS sender for Amazon Cognito user pools on AWS Lambda
 cognito-domain,7clouds-terraform-modules,16990,aws,https://github.com/7clouds-terraform-modules/terraform-aws-cognito-domain,
 cognito-elasticsearch,hendrixroa,6558,aws,https://github.com/hendrixroa/terraform-aws-cognito-elasticsearch,Module to provisioning elasticsearch domain protected with cognito.
-cognito-hooks,cruxstack,30845,aws,https://github.com/cruxstack/terraform-aws-cognito-hooks,Terraform module to deploy AWS Lambda handlers for Amazon Cognito triggers.
+cognito-hooks,cruxstack,30845,aws,https://github.com/cruxstack/terraform-aws-cognito-hooks,"Terraform module to deploy AWS Lambda handlers for Amazon Cognito user pool triggers, driven by Rego policies"
 cognito-identity-pool-mod,corpit-consulting-public,2800,aws,https://github.com/corpit-consulting-public/terraform-aws-cognito-identity-pool,
 cognito-identity-provider,corpit-consulting-public,3542,aws,https://github.com/corpit-consulting-public/terraform-aws-cognito-identity-provider,
 cognito-lite,JamesWoolfenden,9073,aws,https://github.com/JamesWoolfenden/terraform-aws-cognito-lite,It's about auth
@@ -4918,8 +4920,8 @@ cognito-user-pool-client-mod,corpit-consulting-public,2801,aws,https://github.co
 cognito-user-pool-domain-mod,corpit-consulting-public,2803,aws,https://github.com/corpit-consulting-public/terraform-aws-cognito-user-pool-domain,
 cognito-user-pool-http-api,voquis,5140,aws,https://github.com/voquis/terraform-aws-cognito-user-pool-http-api,Terraform module to provision HTTP API (v2) authorizer with Cognito user pool
 cognito-userpool,birkoff,25563,aws,https://github.com/birkoff/terraform-aws-cognito-userpool,
-cognito-userpool,cruxstack,20451,aws,https://github.com/cruxstack/terraform-aws-cognito-userpool,Terraform Module to provision Cognito userpool
-cognito-userpool-clients,cruxstack,20527,aws,https://github.com/cruxstack/terraform-aws-cognito-userpool-clients,Terraform Module to provision Cognito userpool clients
+cognito-userpool,cruxstack,20451,aws,https://github.com/cruxstack/terraform-aws-cognito-userpool,Terraform module to create an Amazon Cognito user pool with sensible defaults and room to extend
+cognito-userpool-clients,cruxstack,20527,aws,https://github.com/cruxstack/terraform-aws-cognito-userpool-clients,Terraform module to create and manage app clients for an Amazon Cognito user pool
 cognito-users,ftcodelib,8663,aws,https://github.com/ftcodelib/terraform-aws-cognito-users,Terrafrom module to create AWS Cognito users and groups
 collection,irfanrp,30325,module,https://github.com/irfanrp/terraform-module-collection,
 collection,observeinc,28681,aws,https://github.com/observeinc/terraform-aws-collection,
@@ -5153,7 +5155,7 @@ config-storage,appzen-oss,11062,aws,https://github.com/appzen-oss/terraform-aws-
 config-storage,cloudposse,6685,aws,https://github.com/cloudposse/terraform-aws-config-storage,This module creates an S3 bucket suitable for storing AWS Config data
 config-store,HappyPathway,26296,aws,https://github.com/HappyPathway/terraform-aws-config-store,Terraform Module
 configmap,cloud-labs-infra,19017,kubernetes,https://github.com/cloud-labs-infra/terraform-kubernetes-configmap,
-configuration,cruxstack,29038,teleport,https://github.com/cruxstack/terraform-teleport-configuration,"Terraform module to configure Teleport, a zero-trust solution from Gravitational, to AWS in high-availability architecture"
+configuration,cruxstack,29038,teleport,https://github.com/cruxstack/terraform-teleport-configuration,"Terraform module to configure Teleport join tokens, roles and SSO connectors for cloud or self-hosted clusters"
 configuration,yros-cloud,29472,github,https://github.com/yros-cloud/terraform-github-configuration,
 confluence-space,gothub97,32535,atlassian,https://github.com/gothub97/terraform-atlassian-confluence-space,Terraform module for managing Atlassian Confluence spaces and group access (gothub97/atlassian provider)
 confluent,JamesWoolfenden,8800,aws,https://github.com/JamesWoolfenden/terraform-aws-confluent,To Provision Confluent Kafka 4
@@ -5727,6 +5729,7 @@ data-factory-trigger-schedule,microsoftexpert,34542,azurerm,https://github.com/m
 data-factory-trigger-tumbling-window,microsoftexpert,34543,azurerm,https://github.com/microsoftexpert/terraform-azurerm-data-factory-trigger-tumbling-window,
 data-fusion,terraform-google-modules,5026,google,https://github.com/terraform-google-modules/terraform-google-data-fusion,Manages Cloud Data Fusion
 data-get-accountid,stevenfeltner,11710,spotinst,https://github.com/stevenfeltner/terraform-spotinst-data-get-accountid,Terraform module to retrieve the Spot account ID
+data-lake,LAHNA1981,36167,aws,https://github.com/LAHNA1981/terraform-aws-data-lake,
 data-lake,okassov,11620,module,https://github.com/okassov/terraform-module-data-lake,
 data-lake-gen2,bootlabstech,26138,azurerm,https://github.com/bootlabstech/terraform-azurerm-data-lake-gen2,
 data-landing-zone,PerfectThymeTech,19500,azurerm,https://github.com/PerfectThymeTech/terraform-azurerm-data-landing-zone,Cloud Scale Analytics - Data Landing Zone Terraform Module
@@ -8167,7 +8170,7 @@ ecs-cluster,cloudposse,15994,aws,https://github.com/cloudposse/terraform-aws-ecs
 ecs-cluster,cn-terraform,3247,aws,https://github.com/cn-terraform/terraform-aws-ecs-cluster,AWS ECS Cluster Terraform Module
 ecs-cluster,code4romania,28702,aws,https://github.com/code4romania/terraform-aws-ecs-cluster,Terraform module for AWS ECS Cluster
 ecs-cluster,corpit-consulting-public,3511,aws,https://github.com/corpit-consulting-public/terraform-aws-ecs-cluster,A Terraform module to create an Amazon Web Services (AWS) EC2 Container Service (ECS) cluster.
-ecs-cluster,cruxstack,20615,aws,https://github.com/cruxstack/terraform-aws-ecs-cluster,Terraform module to properly provision an auto-scaling ECS cluster
+ecs-cluster,cruxstack,20615,aws,https://github.com/cruxstack/terraform-aws-ecs-cluster,"Terraform module to create an Amazon ECS cluster with auto-scaling EC2 capacity, including Spot instances"
 ecs-cluster,devops-workflow,1875,aws,https://github.com/devops-workflow/terraform-aws-ecs-cluster,Terraform module which creates AWS ECS resources
 ecs-cluster,dod-iac,8344,aws,https://github.com/dod-iac/terraform-aws-ecs-cluster,An AWS ECS Cluster
 ecs-cluster,dwmkerr,1874,aws,https://github.com/dwmkerr/terraform-aws-ecs-cluster,Build an Amazon Elastic Container Services Cluster with Terraform.
@@ -8573,7 +8576,7 @@ eip,terraform-tencentcloud-modules,16256,tencentcloud,https://github.com/terrafo
 eip,terraform-volcenginecc-modules,35568,volcenginecc,https://github.com/terraform-volcenginecc-modules/terraform-volcenginecc-eip,Terraform module for volcengine/byteplus Cloud Control (cc)
 eip,xujunnnn,3740,alicloud,https://github.com/xujunnnn/terraform-alicloud-eip,Terraform module which creates Eip(s) on Alibaba Cloud.
 eip-anycast,terraform-alicloud-modules,12687,alicloud,https://github.com/alibabacloud-automation/terraform-alicloud-eip-anycast,Terraform Module for creating EIP anycast on Alibaba Cloud.
-eip-manager,cruxstack,20255,aws,https://github.com/cruxstack/terraform-aws-eip-manager,Terraform module for a serverless service that actively and dynamically binds AWS Elastic IPs to EC2 instances
+eip-manager,cruxstack,20255,aws,https://github.com/cruxstack/terraform-aws-eip-manager,Terraform module to deploy a Lambda service that assigns a pool of Elastic IPs to EC2 instances
 eip-slb-ecs-polardb,terraform-alicloud-modules,10126,alicloud,https://github.com/alibabacloud-automation/terraform-alicloud-eip-slb-ecs-polardb,
 eip-slb-ecs-rds,terraform-alicloud-modules,10134,alicloud,https://github.com/alibabacloud-automation/terraform-alicloud-eip-slb-ecs-rds,
 eip-slb-ecs-redis-polardb,terraform-alicloud-modules,10181,alicloud,https://github.com/alibabacloud-automation/terraform-alicloud-eip-slb-ecs-redis-polardb,eip+slb+ecs+redis+polardb instance create
@@ -10314,7 +10317,7 @@ github-oidc-provider,truemark,18049,aws,https://github.com/truemark/terraform-aw
 github-oidc-provisioner,truemark,18270,aws,https://github.com/truemark/terraform-aws-github-oidc-provisioner,
 github-oidc-role,chrispsheehan,27735,aws,https://github.com/chrispsheehan/terraform-aws-github-oidc-role,A terraform module for creating a self updating github OIDC role for AWS resources
 github-oidc-role,stroeer,30346,aws,https://github.com/stroeer/terraform-aws-github-oidc-role,Terraform module to manage an AWS IAM role to use in GitHub actions
-github-ops-app,cruxstack,30843,aws,https://github.com/cruxstack/terraform-aws-github-ops-app,"Terraform module to deploy GitHub Ops App on AWS Lambda with API Gateway for team sync, PR compliance, and Slack notifications"
+github-ops-app,cruxstack,30843,aws,https://github.com/cruxstack/terraform-aws-github-ops-app,"Terraform module to deploy github-ops-app on AWS Lambda for Okta team sync, PR compliance and Slack alerts"
 github-org,ngs,4917,cloudflare,https://github.com/ngs/terraform-cloudflare-github-org,
 github-org-verification,ksatirli,15039,dnsimple,https://github.com/ksatirli/terraform-dnsimple-github-org-verification,Terraform Module: GitHub Organization verification record for DNSimple
 github-pages,ivankorn,32532,spaceship,https://github.com/ivankorn/terraform-spaceship-github-pages,
@@ -10336,7 +10339,7 @@ github-runner,CleverCloud,35459,clevercloud,https://github.com/CleverCloud/terra
 github-runner,HappyPathway,26131,ecs,https://github.com/HappyPathway/terraform-ecs-github-runner,Terraform Module
 github-runner,aditya9441,21605,aws,https://github.com/aditya9441/terraform-aws-github-runner,Terraform module for scalable GitHub action runners on AWS
 github-runner,colbynh,21189,aws,https://github.com/colbynh/terraform-aws-github-runner,Terraform module for self-hosted scalable GitHub action runners on dedicated AWS EC2 instances
-github-runner,cruxstack,20268,aws,https://github.com/cruxstack/terraform-aws-github-runner,Terraform module for self-hosted scalable GitHub action runners on dedicated AWS EC2 instances
+github-runner,cruxstack,20268,aws,https://github.com/cruxstack/terraform-aws-github-runner,"Terraform module to deploy autoscaling, self-hosted GitHub Actions runners on dedicated EC2 instances"
 github-runner,github-aws-runners,27343,aws,https://github.com/github-aws-runners/terraform-aws-github-runner,Terraform module for scalable GitHub action runners on AWS
 github-runner,liatrio,16249,azure,https://github.com/liatrio/terraform-azure-github-runner,Terraform module for scalable GitHub action runners on Azure
 github-runner,markti,23335,azurerm,https://github.com/markti/terraform-azurerm-github-runner,Provision a Custom Runner for GitHub Actions
@@ -10894,7 +10897,7 @@ helm-neo4j,c0x12c,29418,aws,https://github.com/c0x12c/terraform-aws-helm-neo4j,
 helm-nginx-ingress-controller,c0x12c,29419,aws,https://github.com/c0x12c/terraform-aws-helm-nginx-ingress-controller,
 helm-opa,c0x12c,29420,aws,https://github.com/c0x12c/terraform-aws-helm-opa,
 helm-release,cloudposse,10189,aws,https://github.com/cloudposse/terraform-aws-helm-release,Create helm release and common aws resources like an eks iam role
-helm-release,cruxstack,35753,aws,https://github.com/cruxstack/terraform-aws-helm-release,"Terraform module to deploy Helm charts to Amazon EKS with optional IRSA roles, for the Helm and Kubernetes v3 providers."
+helm-release,cruxstack,35753,aws,https://github.com/cruxstack/terraform-aws-helm-release,Terraform module to deploy Helm charts to Amazon EKS with optional IAM roles for service accounts
 helm-release,figurate,6114,helm,https://github.com/figurate/terraform-helm-helm,Provision common Kubernetes services with Helm
 helm-release,getindata,22646,gke,https://github.com/getindata/terraform-gke-helm-release,GKE Helm release module
 helm-release,skyfjall,14129,flux,https://github.com/skyfjell/terraform-flux-helm-release,Create a FluxCD HelmRelease Custom Resource
@@ -11957,7 +11960,7 @@ k3s,boeboe,9126,azure,https://github.com/boeboe/terraform-azure-k3s,Terraform mo
 k3s,camptocamp,7026,docker,https://github.com/camptocamp/terraform-docker-k3s,
 k3s,camptocamp,7221,libvirt,https://github.com/camptocamp/terraform-libvirt-k3s,
 k3s,cicdteam,6640,hcloud,https://github.com/cicdteam/terraform-hcloud-k3s,Kubernetes (k3s) Terraform installer for Hetzner Cloud
-k3s,cruxstack,29177,aws,https://github.com/cruxstack/terraform-aws-k3s,Terraform module to provision a self-managed K3s cluster on AWS EC2.
+k3s,cruxstack,29177,aws,https://github.com/cruxstack/terraform-aws-k3s,"Terraform module to create a self-managed, high-availability K3s Kubernetes cluster on AWS EC2"
 k3s,daemienb,30705,proxmox,https://github.com/daemienb/terraform-proxmox-k3s,A terraform module to get k3s up and running on Proxmox VE real quick.
 k3s,digitalis-io,31566,hetzner,https://github.com/digitalis-io/terraform-hetzner-k3s,Terraform module to create a k3s cluster in Hetzner
 k3s,digitalis-io,31572,aws,https://github.com/digitalis-io/terraform-aws-k3s,Terraform module to deploy a K3s Cluster in AWS
@@ -12052,6 +12055,7 @@ k8s-lima,oatlabs,34460,aws,https://github.com/oatlabs/terraform-aws-k8s-lima,
 k8s-multus-gtp5g,boeboe,11164,aws,https://github.com/boeboe/terraform-aws-k8s-multus-gtp5g,Terraform module to bootstrap a K8S Cluster with Multus and GTP5G on AWS
 k8s-network,opzkit,10310,aws,https://github.com/opzkit/terraform-aws-k8s-network,
 k8s-node-pool,bfrunza,3531,google,https://github.com/bfrunza/terraform-google-k8s-node-pool,Terraform module which deploys a node-pool on GCP
+k8s-sealed-secrets-sealer,cruxstack,36169,aws,https://github.com/cruxstack/terraform-aws-k8s-sealed-secrets-sealer,Terraform module to deploy the k8s-sealed-secrets-sealer control plane on AWS Lambda and API Gateway
 k8s-vm,seadiaz,4373,azurerm,https://github.com/seadiaz/terraform-azurerm-k8s-vm,Azure Virtual Machine resources Terraform module for k8s cluster.
 kafka,TigranKhudav,29209,keycloak,https://github.com/TigranKhudav/terraform-keycloak-kafka,
 kafka,apsarastack-automation,31830,alibabacloudstack,https://github.com/apsarastack-automation/terraform-alibabacloudstack-kafka,Terraform Module for the Alikafka product in terraform-provider-alibabacloudstack
@@ -14647,6 +14651,7 @@ monitor,telekom-mms,31889,azurerm,https://github.com/telekom-mms/terraform-azure
 monitor-aad-diagnostic-setting,microsoftexpert,34320,azurerm,https://github.com/microsoftexpert/terraform-azurerm-monitor-aad-diagnostic-setting,
 monitor-action-group,farrukh90,9432,azurerm,https://github.com/farrukh90/terraform-azurerm-monitor-action-group,https://registry.terraform.io/modules/farrukh90/monitor-action-group/azurerm/latest
 monitor-action-group,libre-devops,26323,azurerm,https://github.com/libre-devops/terraform-azurerm-monitor-action-group,
+monitor-action-group,libre-devops,36172,azapi,https://github.com/libre-devops/terraform-azapi-monitor-action-group,
 monitor-action-group,microsoftexpert,34319,azurerm,https://github.com/microsoftexpert/terraform-azurerm-monitor-action-group,
 monitor-activity-log-alert,farrukh90,9434,azurerm,https://github.com/farrukh90/terraform-azurerm-monitor-activity-log-alert,https://registry.terraform.io/modules/farrukh90/monitor-activity-log-alert/azurerm/latest
 monitor-activity-log-alert,microsoftexpert,34318,azurerm,https://github.com/microsoftexpert/terraform-azurerm-monitor-activity-log-alert,
@@ -15669,7 +15674,7 @@ network-policy,microsoftexpert,33272,kubernetes,https://github.com/microsoftexpe
 network-private,lukibsubekti,26760,upcloud,https://github.com/lukibsubekti/terraform-upcloud-network-private,
 network-privatelink,seg-way,20577,azurerm,https://github.com/segateway/terraform-azurerm-network-privatelink,
 network-privatelink,segateway,20636,azurerm,https://github.com/segateway/terraform-azurerm-network-privatelink,
-network-protocol-proxy,cruxstack,27665,aws,https://github.com/cruxstack/terraform-aws-network-protocol-proxy,Terraform Module to deploy haproxy-based network proxy to expose private resource to externally to consumers such as vendors.
+network-protocol-proxy,cruxstack,27665,aws,https://github.com/cruxstack/terraform-aws-network-protocol-proxy,Terraform module to deploy an HAProxy TCP proxy on EC2 behind an NLB to expose private resources
 network-ranges-bulk,catonetworks,29858,cato,https://github.com/catonetworks/terraform-cato-network-ranges-bulk,
 network-resources,bootlabstech,20656,google,https://github.com/bootlabstech/terraform-google-network-resources,Creates GCP network resources
 network-resources,mpaas-ai-module,32706,google,https://github.com/mpaas-ai-module/terraform-google-network-resources,
@@ -15899,6 +15904,7 @@ nginx-instance,iskilicaslan61,30341,aws,https://github.com/iskilicaslan61/terraf
 nginx-instance,vaibhav17octo,25457,aws,https://github.com/vaibhav17octo/terraform-aws-nginx-instance,Install an ec2 instance using terraform 
 nginx-lb-ts,tspenchev000,18076,aws,https://github.com/tspenchev000/terraform-aws-nginx-lb-ts,
 nginx-nginx-latency-high,terraform-shoreline-modules,20369,shoreline,https://github.com/terraform-shoreline-modules/terraform-shoreline-nginx-nginx-latency-high,This repository was generated automatically based on a Shoreline Insights Runbook.
+nginx-proxy-manager,cruxstack,36170,aws,https://github.com/cruxstack/terraform-aws-nginx-proxy-manager,Terraform module to deploy Nginx Proxy Manager on a self-healing EC2 instance with an Elastic IP
 nginx-server,paul-cruz,15468,aws,https://github.com/paul-cruz/terraform-aws-nginx-server,Dev module for create an EC2 instance hosting a nginx server with terraform
 nginx-server,paul-cruz,15470,google,https://github.com/paul-cruz/terraform-google-nginx-server,Dev module for create a Compute Engine instance hosting a nginx server with terraform
 nginx-upstream-peers-fails-in-nginx,terraform-shoreline-modules,20373,shoreline,https://github.com/terraform-shoreline-modules/terraform-shoreline-nginx-upstream-peers-fails-in-nginx,This repository was generated automatically based on a Shoreline Insights Runbook.
@@ -16192,7 +16198,7 @@ octal,project-octal,8249,kubernetes,https://github.com/project-octal/terraform-k
 octal-extras,project-octal,11063,kubernetes,https://github.com/project-octal/terraform-kubernetes-octal-extras,
 octo,ElectroRoute-Japan,21586,alphaus,https://github.com/ElectroRoute-Japan/terraform-alphaus-octo,Repository to allow for Terraform access to Alphaus Cloud's OCTO product
 octo,alphauslabs,24465,aws,https://github.com/alphauslabs/terraform-aws-octo,Terraform module for AWS account setup in OCTO
-octo-sts-serverless,cruxstack,32353,aws,https://github.com/cruxstack/terraform-aws-octo-sts-serverless,Deploy Chainguard's Octo-STS (GitHub Security Token Service) to AWS Lambda and API-Gateway with Terraform.
+octo-sts-serverless,cruxstack,32353,aws,https://github.com/cruxstack/terraform-aws-octo-sts-serverless,Terraform module to deploy Octo STS on AWS Lambda to exchange OIDC tokens for short-lived GitHub tokens
 octvnet,ratnac37,11050,azurerm,https://github.com/ratnac37/terraform-azurerm-octvnet,This is azure terraform module created by oct batch
 odoo,djangoflow,15582,kubernetes,https://github.com/djangoflow/terraform-kubernetes-odoo,Opinionated Odoo deployment to GCP / GKE
 odoo,djangoflow,24087,docker,https://github.com/djangoflow/terraform-docker-odoo,Docker swarm Odoo installation
@@ -19464,8 +19470,8 @@ s3-website-tests,desainiravp,26290,aws,https://github.com/desainiravp/terraform-
 s3-with-replica,echomike80,10090,aws,https://github.com/echomike80/terraform-aws-s3-with-replica,
 s3-yum-repo,claranet,738,aws,https://github.com/claranet/terraform-aws-s3-yum-repo,Manages a YUM repository in an S3 bucket
 s3-yum-repo,rhythmictech,7941,aws,https://github.com/rhythmictech/terraform-aws-s3-yum-repo,WIP turn an S3 bucket into a yum repo :yum:
-s3-zip-uploader,cruxstack,20229,aws,https://github.com/cruxstack/terraform-aws-s3-zip-uploader,Terraform Module to an upload zip to S3 bucket
-s3-zip-uploader,sgtoj,20017,aws,https://github.com/cruxstack/terraform-aws-s3-zip-uploader,Terraform Module to an upload zip to S3 bucket
+s3-zip-uploader,cruxstack,20229,aws,https://github.com/cruxstack/terraform-aws-s3-zip-uploader,"Terraform module to upload the contents of a zip file to an S3 bucket, file by file"
+s3-zip-uploader,sgtoj,20017,aws,https://github.com/cruxstack/terraform-aws-s3-zip-uploader,"Terraform module to upload the contents of a zip file to an S3 bucket, file by file"
 s3_bucket,AutomateTheCloud,35375,aws,https://github.com/AutomateTheCloud/terraform-aws-s3_bucket,"Terraform module for Amazon S3 buckets with secure defaults: private, encrypted, HTTPS-only, and ACLs off."
 s3_bucket,vinhdat4999,20872,kmsdemo,https://github.com/vinhdat4999/terraform-kmsdemo-s3_bucket,
 s3_bucket-logs,AutomateTheCloud,35467,aws,https://github.com/AutomateTheCloud/terraform-aws-s3_bucket-logs,"Terraform module for S3 buckets that hold security and audit logs, with each AWS service limited to the accounts and prefix you name."
@@ -20185,7 +20191,7 @@ securityhub-account,kn47ytv9mv,35329,aws,https://github.com/kn47ytv9mv/terraform
 securityhub-batchupdatefindings,infralicious,24761,aws,https://github.com/infralicious/terraform-aws-securityhub-batchupdatefindings,Terraform module to update AWS securityhub findings such as suppressions
 securityhub-summary-email,Gooygeek,10977,aws,https://github.com/Gooygeek/terraform-aws-securityhub-summary-email,Generates and sends a periodic email summarising of Security Hub. Based on https://github.com/aws-samples/aws-security-hub-summary-email
 securityhub-to-sns,rhythmictech,5383,aws,https://github.com/rhythmictech/terraform-aws-securityhub-to-sns,Use CloudWatch to send SecurityHub events to SNS
-securityhubv2-bot,cruxstack,30844,aws,https://github.com/cruxstack/terraform-aws-securityhubv2-bot,Terraform Module to deploy SecurityHub V2 bot on AWS serverless technologies
+securityhubv2-bot,cruxstack,30844,aws,https://github.com/cruxstack/terraform-aws-securityhubv2-bot,Terraform module to deploy a Lambda bot that auto-closes AWS Security Hub v2 findings and alerts Slack
 seed-audio-ai-pwa-toolkit,bbwdadfg,32813,null,https://github.com/bbwdadfg/terraform-null-seed-audio-ai-pwa-toolkit,
 seldon,combinator-ml,9110,k8s,https://github.com/combinator-ml/terraform-k8s-seldon,Seldon as a combinator.ml component
 selenium,StayWell,4893,aws,https://github.com/StayWell/terraform-aws-selenium,
@@ -20942,6 +20948,7 @@ sns-pagerduty,dubiety,1942,aws,https://github.com/dubiety/terraform-aws-sns-page
 sns-relay,High-Trail-Studios,35351,aws,https://github.com/High-Trail-Studios/terraform-aws-sns-relay,
 sns-slack,Invicton-Labs,9632,aws,https://github.com/Invicton-Labs/terraform-aws-sns-slack,Creates an SNS topic where all messages are sent to a Slack channel.
 sns-slack-alerts-lambda,SagarGhagare,3756,aws,https://github.com/SagarGhagare/terraform-aws-sns-slack-alerts-lambda,Terraform module which uses SNS topic and Lambda function to sends notifications to Slack
+sns-slack-forwarder,cruxstack,36171,aws,https://github.com/cruxstack/terraform-aws-sns-slack-forwarder,Terraform module to create SNS topics and forward their messages to Slack channels with routing rules
 sns-sqs,kogunlowo123,31608,aws,https://github.com/kogunlowo123/terraform-aws-sns-sqs,"Terraform module for AWS SNS topics and SQS queues with subscriptions, dead-letter queues, FIFO, and KMS encryption"
 sns-subscription,bootlabstech-m,17878,aws,https://github.com/bootlabstech-m/terraform-aws-sns-subscription,Creates an AWS SNS subscription for topic.
 sns-subscription,mpaas-ai-module,32610,aws,https://github.com/mpaas-ai-module/terraform-aws-sns-subscription,
@@ -22427,8 +22434,8 @@ tektoncd,kubestack-modules,21109,kustomization,https://github.com/kubestack-modu
 telemetry,snowplow-devops,9293,snowplow,https://github.com/snowplow-devops/terraform-snowplow-telemetry,
 teleport,infrahouse,29163,aws,https://github.com/infrahouse/terraform-aws-teleport,Module deploys a single node Teleport cluster.
 teleport,nlamirault,11131,aws,https://github.com/nlamirault/terraform-aws-teleport,Terraform module for Teleport
-teleport-cluster,cruxstack,20275,aws,https://github.com/cruxstack/terraform-aws-teleport-cluster,"Terraform module to deploy Teleport, a zero-trust solution from Gravitational, to AWS in high-availability architecture"
-teleport-node,cruxstack,28983,aws,https://github.com/cruxstack/terraform-aws-teleport-node,"Terraform module to deploy Teleport node, a zero-trust solution from Gravitational, to AWS in high-availability architecture"
+teleport-cluster,cruxstack,20275,aws,https://github.com/cruxstack/terraform-aws-teleport-cluster,Terraform module to deploy a high-availability Teleport cluster on AWS behind a Network Load Balancer
+teleport-node,cruxstack,28983,aws,https://github.com/cruxstack/terraform-aws-teleport-node,"Terraform module to deploy self-healing EC2 instances that join Teleport as SSH, app or database agents"
 teleport-storage,cloudposse,864,aws,https://github.com/cloudposse-archives/terraform-aws-teleport-storage,"Gravitational Teleport backing services (S3, DynamoDB)"
 temp,LouisMateri,32050,fake,https://github.com/LouisMateri/terraform-fake-temp,
 tempest-pushgateway,vexxhost,8412,kubernetes,https://github.com/vexxhost/terraform-kubernetes-tempest-pushgateway,
@@ -24412,7 +24419,7 @@ vpc-module-lubna,lubgitsample,28726,aws,https://github.com/lubgitsample/terrafor
 vpc-modules,claranet,739,aws,https://github.com/claranet/terraform-aws-vpc-modules,Terraform modules for AWS VPC management
 vpc-nat,viceIII,769,aws,https://github.com/viceIII/terraform-aws-vpc-nat,
 vpc-network,Nadir24950,24826,aws,https://github.com/Nadir24950/terraform-aws-vpc-network,A terraform module that provides an AWS network
-vpc-network,cruxstack,20225,aws,https://github.com/cruxstack/terraform-aws-vpc-network,Terraform Module to deploy a VPC network.
+vpc-network,cruxstack,20225,aws,https://github.com/cruxstack/terraform-aws-vpc-network,"Terraform module to create an AWS VPC with public and private subnets, NAT, flow logs and endpoints"
 vpc-network,cto-data-infra,16849,google,https://github.com/cto-data-infra/terraform-google-vpc-network,
 vpc-network,devops4me,3108,aws,https://github.com/devops4me/terraform-aws-vpc-network,Intelligently creates a redundant VPC network across availability zones with subnets gateways and routes to house any service eco-system.
 vpc-network,dflook,24708,aws,https://github.com/dflook/terraform-aws-vpc-network,Composable modules for creating AWS VPCs
@@ -24519,6 +24526,7 @@ vpc-vpc,terraform-navercloudplatform-modules,26549,ncloud,https://github.com/ter
 vpc-vsi,cloud-native-toolkit,14570,ibm,https://github.com/terraform-ibm-modules/terraform-ibm-toolkit-vpc-vsi,Module to provision a Virtual Server instance in an IBM Cloud Virtual Private Cloud instance
 vpc-with-nat-instance,phenixcoder,11510,aws,https://github.com/phenixcoder/terraform-aws-vpc-with-nat-instance,
 vpc-with-subnets,Quansight,21748,aws,https://github.com/Quansight/terraform-aws-vpc-with-subnets,A terraform module to create a vpc with dynamic subnets.
+vpc-wrapper,LAHNA1981,36166,aws,https://github.com/LAHNA1981/terraform-aws-vpc-wrapper,Production-ready VPC wrapper around terraform-aws-modules/vpc with opinionated defaults
 vpc-wsc,mehdi-wsc,4456,aws,https://github.com/mehdi-wsc/terraform-aws-vpc-wsc,
 vpc1,Aizhamal2312,7089,google,https://github.com/Aizhamal2312/terraform-google-vpc11,
 vpc1,BibigulKosherova,28629,aws,https://github.com/BibigulKosherova/terraform-aws-vpc1,
@@ -24778,7 +24786,7 @@ waf-standard,7clouds-terraform-modules,15905,aws,https://github.com/7clouds-terr
 waf-webacl-supporting-resources,Dr4il,3305,aws,https://github.com/Dr4il/terraform-aws-waf-webacl-supporting-resources,A module to create several resources needed by AWS WAF WebACL.
 waf-webaclv2,Dugera27,16131,aws,https://github.com/Dugera27/terraform-aws-waf-webaclv2,Terraform module to configure WAF V2 Web ACL with managed rules for Application Load Balancer
 waf-webaclv2,DugeraProve,21941,aws,https://github.com/DugeraProve/terraform-aws-waf-webaclv2,Terraform module to configure WAF V2 Web ACL with managed rules for Application Load Balancer
-waf-webaclv2,cruxstack,30842,aws,https://github.com/cruxstack/terraform-aws-waf-webaclv2,Terraform module to configure WAF Web ACL V2 for Application Load Balancer or Cloudfront distribution.
+waf-webaclv2,cruxstack,30842,aws,https://github.com/cruxstack/terraform-aws-waf-webaclv2,Terraform module to configure an AWS WAFv2 web ACL for an Application Load Balancer or CloudFront
 waf-webaclv2,dasmeta,20232,aws,https://github.com/dasmeta/terraform-aws-waf-webaclv2,Terraform module to configure WAF V2 Web ACL with managed rules for Application Load Balancer
 waf-webaclv2,devopsbeast,12054,aws,https://github.com/devopsbeast/terraform-aws-waf-webaclv2,Terraform module to configure WAF V2 Web ACL with managed rules for Application Load Balancer
 waf-webaclv2,umotif-public,4442,aws,https://github.com/umotif-public/terraform-aws-waf-webaclv2,Terraform module to configure WAF V2 Web ACL with managed rules for Application Load Balancer
@@ -25269,8 +25277,8 @@ yaml-variables,0x022b,10143,local,https://github.com/0x022b/terraform-local-yaml
 yaml-variables,0x022b,10144,tfe,https://github.com/0x022b/terraform-tfe-yaml-variables,Set and use Terraform Cloud workspace variables from a file
 yaml-vars-parser,yurymkomarov,4718,local,https://github.com/yurymkomarov/terraform-local-yaml-vars-parser,YAML vars parser
 yaml_json,levmel,15791,multidecoder,https://github.com/levmel/terraform-multidecoder-yaml_json,Access multi JSON and/or YAML files with their relative paths in one step.
-yopass,cruxstack,20226,aws,https://github.com/cruxstack/terraform-aws-yopass,Terraform Module to deploy Yopass on AWS serverless technologies
-yopass,sgtoj,19976,aws,https://github.com/cruxstack/terraform-aws-yopass,Terraform Module to deploy Yopass on AWS serverless technologies
+yopass,cruxstack,20226,aws,https://github.com/cruxstack/terraform-aws-yopass,"Terraform module to deploy Yopass for sharing secrets on AWS Lambda, CloudFront and DynamoDB"
+yopass,sgtoj,19976,aws,https://github.com/cruxstack/terraform-aws-yopass,"Terraform module to deploy Yopass for sharing secrets on AWS Lambda, CloudFront and DynamoDB"
 yugabyte,rkarthik007,785,aws,https://github.com/rkarthik007/terraform-aws-yugabyte,A Terraform module to deploy and run YugaByte on AWS.
 yum-repo,QuiNovas,1471,aws,https://github.com/QuiNovas/terraform-aws-yum-repo,Creates an S3 based Yum repository and auto-indexes it upon upload of new RPM's
 zedcloud-aws-s3-datastore,bayupw,15810,aws,https://github.com/bayupw/terraform-aws-zedcloud-aws-s3-datastore,Terraform module for creating AWS S3 bucket to be used for Zededa ZedCloud Data Store
