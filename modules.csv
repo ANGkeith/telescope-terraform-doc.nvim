@@ -547,6 +547,7 @@ agent-substrate-executor,terraform-volcenginecc-modules,36070,volcenginecc,https
 agent-workspace,douklar,32346,aws,https://github.com/douklar/terraform-aws-agent-workspace,
 agentcore,LuisOsuna117,31476,aws,https://github.com/LuisOsuna117/terraform-aws-agentcore,Community Terraform module for Amazon Bedrock AgentCore with composable components and production-friendly defaults
 agentcore,aws-ia,30373,aws,https://github.com/aws-ia/terraform-aws-agentcore,
+agentcore,hansohn,36320,aws,https://github.com/hansohn/terraform-aws-agentcore,
 agentcore,terraform-aws-mod,31978,aws,https://github.com/terraform-aws-mod/terraform-aws-agentcore,
 agentcore-dcr,fivexl,35715,aws,https://github.com/fivexl/terraform-aws-agentcore-dcr,
 agentless-onboarding,imperva,24973,dsfhub,https://github.com/imperva/terraform-dsfhub-agentless-onboarding,Terraform modules for onboarding cloud sources to DSF hub
@@ -1234,6 +1235,7 @@ api-gateway-enable-cors,RishabhTayal,16014,aws,https://github.com/RishabhTayal/t
 api-gateway-enable-cors,aarbarr,9504,aws,https://github.com/aarbarr/terraform-aws-api-gateway-enable-cors,Easily add an OPTIONS method to an API Gateway resource to enable CORS
 api-gateway-enable-cors,squidfunk,1151,aws,https://github.com/squidfunk/terraform-aws-api-gateway-enable-cors,Easily add an OPTIONS method to an API Gateway resource to enable CORS
 api-gateway-export,rojopolis,1671,aws,https://github.com/rojopolis/terraform-aws-api-gateway-export,Export AWS API Gateway definition
+api-gateway-http-api,libre-devops,36334,aws,https://github.com/libre-devops/terraform-aws-api-gateway-http-api,
 api-gateway-lambda-dynamodb,crisboarna,1069,aws,https://github.com/crisboarna/terraform-aws-api-gateway-lambda-dynamodb,"Terraform module which deploys a serverless HTTP endpoint backed by AWS API Gateway, Lambda & DynamoDB "
 api-gateway-lambda-integration,infrablocks,16614,aws,https://github.com/infrablocks/terraform-aws-api-gateway-lambda-integration,Terraform module for integrating a lambda to an existing API gateway
 api-gateway-lambda-resource,infrablocks,2720,aws,https://github.com/infrablocks/terraform-aws-api-gateway-lambda-integration,Terraform module for integrating a lambda to an existing API gateway
@@ -3298,6 +3300,7 @@ billing-export,IAmFrench,18451,alicloud,https://github.com/IAmFrench/terraform-a
 billing-export,IAmFrench,24956,aws,https://github.com/IAmFrench/terraform-aws-billing-export,Terraform Module which creates FinOps FOCUS billing export on AWS.
 billing-export,IAmFrench,26480,azurerm,https://github.com/IAmFrench/terraform-azurerm-billing-export,"Terraform Module witch creates billing export, including FOCUS, on Azure. "
 billing-export,tfstack,26994,aws,https://github.com/tfstack/terraform-aws-billing-export,Terraform module to manage AWS billing export.
+billing-export-views,altissimo-hq,36328,google,https://github.com/altissimo-hq/terraform-google-billing-export-views,
 billing-notifications,squareops,26447,aws,https://github.com/squareops/terraform-aws-billing-notifications,"Terraform module to deploy an AWS budget forecast, automatically sending notifications when usage exceeds specified budget limits, ensuring proactive cost management and alerts."
 billing-policy,infrablocks,3597,aws,https://github.com/infrablocks/terraform-aws-billing-policy,A Terraform module for managing an AWS IAM policy allowing viewing or modifying billing information.
 billing-role,DNXLabs,5724,aws,https://github.com/DNXLabs/terraform-aws-billing-role,This terraform module creates an Identity Access Management (IAM) role that allows an Identity Providers and Federation (IDP) account to assume billing functions.
@@ -4256,7 +4259,7 @@ cloudbricks-windows-compute,oracle-devrel,10281,oci,https://github.com/oracle-de
 cloudbricks-windows-iscsi-disks,oracle-devrel,10282,oci,https://github.com/oracle-devrel/terraform-oci-cloudbricks-windows-iscsi-disks,OCI Cloud Bricks: iSCSI Disks (Windows)
 cloudbuild,memes,12067,google,https://github.com/memes/terraform-google-cloudbuild,Helper module to setup various Cloud Build triggers
 cloudbuild-gcr,google-terraform-modules,1567,google,https://github.com/google-terraform-modules/terraform-google-cloudbuild-gcr," Create triggers CloudBuild GCR"
-cloudbuild-notifier,altissimo-hq,24844,google,https://github.com/altissimo-hq/terraform-google-cloudbuild-notifier,Deploys the Google Cloud Build Notifier as a Cloud Run Service
+cloudbuild-notifier,altissimo-hq,24844,google,https://github.com/altissimo-hq/terraform-google-cloudbuild-notifier,
 cloudbuildv2-connection,altissimo-hq,18660,google,https://github.com/altissimo-hq/terraform-google-cloudbuildv2-connection,Creates a Google Cloud Build v2 GitHub Connection and Repositories
 cloudcertainty-hub,cloudcertainty,35597,aws,https://github.com/cloudcertainty/terraform-aws-cloudcertainty-hub,
 cloudcheckr,ganexcloud,33778,aws,https://github.com/ganexcloud/terraform-aws-cloudcheckr,
@@ -4832,6 +4835,7 @@ codebuild-gitlab-webhook,BotTech,5020,aws,https://github.com/BotTech/terraform-a
 codebuild-iam-role,dod-iac,14009,aws,https://github.com/dod-iac/terraform-aws-codebuild-iam-role,Creates an IAM role for use as a CodeBuild service role.
 codebuild-project,Lupus-Metallum,9367,aws,https://github.com/Lupus-Metallum/terraform-aws-codebuild-project,Used to deploy code build projects with all required/optional configuration
 codebuild-project,bancoripleyperu,8327,aws,https://github.com/bancoripleyperu/terraform-aws-codebuild-project,Module of Terraform
+codebuild-project,libre-devops,36333,aws,https://github.com/libre-devops/terraform-aws-codebuild-project,
 codebuild-project,madelabs,20115,aws,https://github.com/madelabs/terraform-aws-codebuild-project,A Terraform module for managing a simple CodeBuild project.
 codebuild-project,pquintero,11459,aws,https://github.com/pquintero/terraform-aws-codebuild-project,This repository contains the basic definition for the AWS CodeBuild
 codebuild-to-slack,en30,2527,aws,https://github.com/en30/terraform-aws-codebuild-to-slack,
@@ -8058,6 +8062,7 @@ ecr-repository,figurate,5015,aws,https://github.com/figurate/terraform-aws-ecr,P
 ecr-repository,geekcell,19765,aws,https://github.com/geekcell/terraform-aws-ecr-repository,Terraform module to provision an Amazon Elastic Container Registry.
 ecr-repository,infrablocks,648,aws,https://github.com/infrablocks/terraform-aws-ecr-repository,A Terraform module for building an ECR repository in AWS.
 ecr-repository,kn47ytv9mv,35342,aws,https://github.com/kn47ytv9mv/terraform-aws-ecr-repository,
+ecr-repository,libre-devops,36335,aws,https://github.com/libre-devops/terraform-aws-ecr-repository,
 ecr-repository,lptech-io,19193,aws,https://github.com/lptech-io/terraform-aws-ecr-repository,Terraform module for ECR repository creation with a dedicated SSM parameter to store the active tag
 ecr-repository,madelabs,20107,aws,https://github.com/madelabs/terraform-aws-ecr-repository,A Terraform module for managing an AWS ECR Repository.
 ecr-repository,nventive,21818,aws,https://github.com/nventive/terraform-aws-ecr-repository,Terraform module to provision an ECR repository.
@@ -9111,6 +9116,7 @@ elastic-compute-cloud-module,akshuu222,31761,aws,https://github.com/akshuu222/te
 elastic-file-system,stanislavzabarylo,28523,aws,https://github.com/stanislavzabarylo/terraform-aws-elastic-file-system,A type-safe Terraform module for provisioning and managing AWS Elastic File System (EFS) resources with robust configuration validation.
 elastic-forwarder,Krossnine,19556,aws,https://github.com/Krossnine/terraform-aws-elastic-forwarder,
 elastic-ip,bootlabstech-m,20111,aws,https://github.com/bootlabstech-m/terraform-aws-elastic-ip,Creates an Elastic IP and attaches it to an instance 
+elastic-ip,libre-devops,36337,aws,https://github.com/libre-devops/terraform-aws-elastic-ip,
 elastic-ip,mpaas-ai-module,33631,aws,https://github.com/mpaas-ai-module/terraform-aws-elastic-ip,
 elastic-loadbalancer,CloudAstro,30248,opentelekomcloud,https://github.com/CloudAstro/terraform-opentelekomcloud-elastic-loadbalancer,
 elastic-metal,tf-scaleway-modules,30911,scaleway,https://github.com/tf-scaleway-modules/terraform-scaleway-elastic-metal,
@@ -9472,6 +9478,7 @@ eventbridge-rule,Senora-dev,29367,aws,https://github.com/Senora-dev/terraform-aw
 eventbridge-rule,kn47ytv9mv,35344,aws,https://github.com/kn47ytv9mv/terraform-aws-eventbridge-rule,
 eventbridge-rule,tfstack,28897,aws,https://github.com/tfstack/terraform-aws-eventbridge-rule,Terraform module to create flexible AWS EventBridge rules
 eventbridge-scheduler,bootlabstech-m,32244,aws,https://github.com/bootlabstech-m/terraform-aws-eventbridge-scheduler,This module is used to create AWS event bridge scheduler to trigger lambda service
+eventbridge-scheduler,libre-devops,36336,aws,https://github.com/libre-devops/terraform-aws-eventbridge-scheduler,
 eventbridge-scheduler,mpaas-ai-module,33634,aws,https://github.com/mpaas-ai-module/terraform-aws-eventbridge-scheduler,
 eventbridge-scheduler-for-lambda,kobakichi,29613,aws,https://github.com/kobakichi/terraform-aws-eventbridge-scheduler-for-lambda,
 eventbridge-slack-notification,c0x12c,30384,aws,https://github.com/c0x12c/terraform-aws-eventbridge-slack-notification,
@@ -9937,6 +9944,7 @@ flink-cluster-base,justtrackio,22054,aws,https://github.com/justtrackio/terrafor
 flo,floruntime,32192,digitalocean,https://github.com/floruntime/terraform-digitalocean-flo,
 floating-ip,terraform-hetzner-modules,35519,hetzner,https://github.com/terraform-hetzner-modules/terraform-hetzner-floating-ip,Create and attach floating IP addresses to your Hetzner Cloud servers
 floating-ip,zoro16,21293,hcloud,https://github.com/zoro16/terraform-hcloud-floating-ip,Terraform module to provision `Floating IP` resources in Hetzner Cloud.
+flow-log,libre-devops,36340,aws,https://github.com/libre-devops/terraform-aws-flow-log,
 flow-logs,lablabs,4740,aws,https://github.com/lablabs/terraform-aws-flow-logs,
 flowlog-bucket,rsclarke,31981,aws,https://github.com/rsclarke/terraform-aws-flowlog-bucket,
 flowlogs,barundel,4159,aws,https://github.com/barundel/terraform-aws-flowlogs,"Terraform for creating flowlogs to s3 from a VPC, Subnet and ENI. "
@@ -12214,6 +12222,7 @@ key-pair,dinara21,8845,aws,https://github.com/dinara21/terraform-aws-key-pair,
 key-pair,diyoras,8844,aws,https://github.com/diyoras/terraform-aws-key-pair,
 key-pair,emil1801,8842,aws,https://github.com/emil1801/terraform-aws-key-pair,
 key-pair,hadenlabs,10583,aws,https://github.com/hadenlabs/terraform-aws-key-pair,Terraform Module to Automatically Generate SSH Key Pairs (Public/Private Keys)
+key-pair,libre-devops,36332,aws,https://github.com/libre-devops/terraform-aws-key-pair,
 key-pair,noorlan,8833,aws,https://github.com/noorlan/terraform-aws-keypair,This is key pair for reviewing 
 key-pair,omiradil,8839,aws,https://github.com/omiradil/terraform-aws-key-pair,
 key-pair,osmdilya,8843,aws,https://github.com/osmdilya/terraform-aws-key-pair,
@@ -15460,6 +15469,7 @@ nat-gateway,gebalamariusz,30741,aws,https://github.com/gebalamariusz/terraform-a
 nat-gateway,getindata,16993,azurerm,https://github.com/getindata/terraform-azurerm-nat-gateway,Terraform module for managing Azure NAT Gateway
 nat-gateway,kumarvna,10040,azurerm,https://github.com/kumarvna/terraform-azurerm-nat-gateway,Terraform module to create Azure NAT Gateway to provide source network address translation (SNAT) for a subnet.
 nat-gateway,libre-devops,23736,azurerm,https://github.com/libre-devops/terraform-azurerm-nat-gateway,
+nat-gateway,libre-devops,36339,aws,https://github.com/libre-devops/terraform-aws-nat-gateway,
 nat-gateway,microsoftexpert,34269,azurerm,https://github.com/microsoftexpert/terraform-azurerm-nat-gateway,
 nat-gateway,ptonini,16757,azurerm,https://github.com/ptonini/terraform-azurerm-nat-gateway,
 nat-gateway,rafalmasiarek,35858,aws,https://github.com/rafalmasiarek/terraform-aws-nat-gateway,"Terraform module provisioning NAT Gateways with CloudWatch alarms and cost-estimation support - no auto-fetched pricing, all inputs explicit."
@@ -16540,7 +16550,7 @@ organization,HappyPathway,1558,tfe,https://github.com/HappyPathway/terraform-tfe
 organization,PCDEV-Cloud,24439,google,https://github.com/PCDEV-Cloud/terraform-google-organization,
 organization,SunDevs,8207,grafana,https://github.com/SunDevs/terraform-grafana-organization,
 organization,altissimo-hq,18651,github,https://github.com/altissimo-hq/terraform-github-organization,
-organization,altissimo-hq,18821,google,https://github.com/altissimo-hq/terraform-google-organization,Manages a Google Cloud Organization
+organization,altissimo-hq,18821,google,https://github.com/altissimo-hq/terraform-google-organization,
 organization,appvia,27238,aws,https://github.com/appvia/terraform-aws-organization,Terraform module used to configure the feature and structure of an AWS organization
 organization,atomesh-tech,33049,aws,https://github.com/atomesh-tech/terraform-aws-organization,
 organization,blackbird-cloud,19240,aws,https://github.com/blackbird-cloud/terraform-aws-organization,Terraform module to create an AWS Organization
@@ -17335,7 +17345,7 @@ project,VladyslavAltyok,14621,team1,https://github.com/VladyslavAltyok/terraform
 project,afonsoaugusto,10057,atlas,https://github.com/afonsoaugusto/terraform-atlas-project,MongoDB Atlas module
 project,aigerim998,21543,module,https://github.com/aigerim998/terraform-module-project,
 project,aka-org,29004,google,https://github.com/aka-org/terraform-google-project,Creates a Google Cloud project and project scoped resources.
-project,altissimo-hq,18626,google,https://github.com/altissimo-hq/terraform-google-project,"Creates a Google Cloud Project, IAM Policy, Service Accounts, and Service Account Keys"
+project,altissimo-hq,18626,google,https://github.com/altissimo-hq/terraform-google-project,
 project,antmelekhin,27245,gitlab,https://github.com/antmelekhin/terraform-gitlab-project,A Terraform module to manage GitLab Projects.
 project,automation64,31824,google,https://github.com/automation64/terraform-google-project,
 project,badal-io,3876,google,https://github.com/badal-io/terraform-google-project,
@@ -18570,6 +18580,7 @@ resource-action,microsoftexpert,33372,azapi,https://github.com/microsoftexpert/t
 resource-deployment-script-azure-cli,microsoftexpert,34150,azurerm,https://github.com/microsoftexpert/terraform-azurerm-resource-deployment-script-azure-cli,
 resource-deployment-script-azure-power-shell,microsoftexpert,34149,azurerm,https://github.com/microsoftexpert/terraform-azurerm-resource-deployment-script-azure-power-shell,
 resource-explorer,jessiehernandez,21403,aws,https://github.com/jessiehernandez/terraform-aws-resource-explorer,AWS Resource Explorer Terraform Module
+resource-gateway,libre-devops,36322,aws,https://github.com/libre-devops/terraform-aws-resource-gateway,
 resource-group,Atul-Git-practise,28695,azurerm,https://github.com/Atul-Git-practise/terraform-azurerm-resource-group,
 resource-group,Darshansndevops,30257,azurerm,https://github.com/Darshansndevops/terraform-azurerm-resource-group,
 resource-group,DeimosCloud,8398,azure,https://github.com/DeimosCloud/terraform-azure-resource-group,
@@ -19056,6 +19067,7 @@ route53-records,cloudboss,25444,aws,https://github.com/cloudboss/terraform-aws-r
 route53-records,ogulcanaydogan,30974,aws,https://github.com/ogulcanaydogan/terraform-aws-route53-records,
 route53-recordsets,terraformdns,1175,aws,https://github.com/terraformdns/terraform-aws-route53-recordsets,Terraform module for creating DNS recordsets in a Route53 zone
 route53-recovery-controller,aws-ia,11711,aws,https://github.com/aws-ia/terraform-aws-route53-recovery-controller,Terraform Module to deploy Route53 Application Recovery Controller components
+route53-resolver,libre-devops,36323,aws,https://github.com/libre-devops/terraform-aws-route53-resolver,
 route53-resolver,tedilabs,36100,aws,https://github.com/tedilabs/terraform-aws-route53-resolver,
 route53-resolver-config,chanakanissanka,15827,aws,https://github.com/chanakanissanka/terraform-aws-route53-resolver-config,
 route53-resolver-dns-firewall,cloudposse,17660,aws,https://github.com/cloudposse/terraform-aws-route53-resolver-dns-firewall,"Terraform module to provision Route 53 Resolver DNS Firewall, firewall rules and rule groups"
@@ -19064,6 +19076,7 @@ route53-resolver-endpoint,kn47ytv9mv,35094,aws,https://github.com/kn47ytv9mv/ter
 route53-resolver-endpoint,mhmdio,8356,aws,https://github.com/mhmdio/terraform-aws-route53-resolver-endpoint,Provides a Route 53 Resolver endpoint Terraform module.
 route53-resolver-rule,kn47ytv9mv,35095,aws,https://github.com/kn47ytv9mv/terraform-aws-route53-resolver-rule,
 route53-resolver-rule,rhythmictech,3132,aws,https://github.com/rhythmictech/terraform-aws-route53-resolver-rule,Create and manage a Route 53 Resolver Resolver Rule.
+route53-resolver-rule-presets,libre-devops,36326,aws,https://github.com/libre-devops/terraform-aws-route53-resolver-rule-presets,
 route53-resolver-rules,lgallard,4263,aws,https://github.com/lgallard/terraform-aws-route53-resolver-rules,Terraform module to create AWS Route53 Resolver Rules.
 route53-s3-http-redirect,TechNative-B-V,15941,aws,https://github.com/TechNative-B-V/terraform-aws-module-route53-s3-http-redirect,Creates a simple http-url forwarding redirect using a Route 53 alias record and a S3 bucket.
 route53-ses,ugns,7936,aws,https://github.com/ugns/terraform-aws-route53-ses,A Simple Email Service setup with AWS Route53
@@ -21088,6 +21101,7 @@ sns-topic,dod-iac,6515,aws,https://github.com/dod-iac/terraform-aws-sns-topic,AW
 sns-topic,figurate,7613,aws,https://github.com/figurate/terraform-aws-messaging,Provision an SNS topic
 sns-topic,justtrackio,17264,aws,https://github.com/justtrackio/terraform-aws-sns-topic,Terraform module which creates a sns topic
 sns-topic,kn47ytv9mv,35102,aws,https://github.com/kn47ytv9mv/terraform-aws-sns-topic,
+sns-topic,libre-devops,36327,aws,https://github.com/libre-devops/terraform-aws-sns-topic,
 sns-topic,mpaas-ai-module,32611,aws,https://github.com/mpaas-ai-module/terraform-aws-sns-topic,
 sns-topic,raringgroup,35850,aws,https://github.com/raringgroup/terraform-aws-sns-topic,
 sns-topics,devops-workflow,613,aws,https://github.com/devops-workflow/terraform-aws-sns-topics,Terraform module to manage AWS SNS topics
@@ -21815,6 +21829,7 @@ step-functions,TerraPros,27849,aws,https://github.com/TerraPros/terraform-aws-st
 step-functions,TerraformFoundation,27925,aws,https://github.com/TerraformFoundation/terraform-aws-step-functions,Terraform module to create AWS Step Functions 🇺🇦
 step-functions,cloudposse,18546,aws,https://github.com/cloudposse/terraform-aws-step-functions,Terraform module to provision AWS Step Functions
 step-functions,delivops,27780,aws,https://github.com/delivops/terraform-aws-step-functions,
+step-functions,libre-devops,36325,aws,https://github.com/libre-devops/terraform-aws-step-functions,
 step-functions,oozou,15129,aws,https://github.com/oozou/terraform-aws-step-functions,
 step-functions,rohanmatre007dev-sys,31838,rohanmatre,https://github.com/rohanmatre007dev-sys/terraform-rohanmatre-step-functions,
 step-functions,terraform-aws-modules,6736,aws,https://github.com/terraform-aws-modules/terraform-aws-step-functions,Terraform module to create AWS Step Functions 🇺🇦
@@ -22615,6 +22630,7 @@ tenx-streamer,log-10x,30947,aws,https://github.com/log-10x/terraform-aws-tenx-st
 tenx-streamer-infra,log-10x,30871,aws,https://github.com/log-10x/terraform-aws-tenx-streamer-infra,
 terra3,it-objects,15991,aws,https://github.com/it-objects/terraform-aws-terra3,Terra3 - An opinionated Terraform module for quickly ramping-up 3-tier-architectures in AWS
 terrable-api,terrable-dev,25822,aws,https://github.com/terrable-dev/terraform-aws-terrable-api,
+terrable-api,terrable-hq,36329,aws,https://github.com/terrable-hq/terraform-aws-terrable-api,
 terrablog,davidnewman,1393,aws,https://github.com/davidnewman/terraform-aws-terrablog,Terraform module for provisioning S3/CloudFront hosted sites.
 terraboard,Dan6erbond,17528,kubernetes,https://github.com/Dan6erbond/terraform-kubernetes-terraboard,
 terraform-Linux-instances,JayyyJayyyyy,23896,aws,https://github.com/JayyyJayyyyy/terraform-aws-terraform-Linux-instances,
@@ -22956,6 +22972,7 @@ transit-gateway,cloudposse,5998,aws,https://github.com/cloudposse/terraform-aws-
 transit-gateway,gadgetry-io,9989,aws,https://github.com/gadgetry-io/terraform-aws-transit-gateway,Terraform AWS Transit Gateway Module
 transit-gateway,kn47ytv9mv,35107,aws,https://github.com/kn47ytv9mv/terraform-aws-transit-gateway,
 transit-gateway,kogunlowo123,31609,aws,https://github.com/kogunlowo123/terraform-aws-transit-gateway,"Enterprise AWS Transit Gateway Terraform module with VPC attachments, custom route tables, RAM sharing, and inter-region peering"
+transit-gateway,libre-devops,36324,aws,https://github.com/libre-devops/terraform-aws-transit-gateway,
 transit-gateway,refractive-space,29665,aws,https://github.com/refractive-space/terraform-aws-transit-gateway,
 transit-gateway,ronaldour,28511,aws,https://github.com/ronaldour/terraform-aws-transit-gateway,
 transit-gateway,terraform-aws-modules,3992,aws,https://github.com/terraform-aws-modules/terraform-aws-transit-gateway,Terraform module to create AWS Transit Gateway resources 🇺🇦
@@ -23587,6 +23604,7 @@ vm,x86-39,29013,libvirt,https://github.com/x86-39/terraform-libvirt-vm,
 vm,x86-39,29014,hetzner,https://github.com/x86-39/terraform-hetzner-vm,
 vm,x86-39,29015,digitalocean,https://github.com/x86-39/terraform-digitalocean-vm,
 vm-and-ip,pezhore,8756,netbox,https://github.com/pezhore/terraform-netbox-vm-and-ip,
+vm-auto-start-stop-solution,libre-devops,36338,azurerm,https://github.com/libre-devops/terraform-azurerm-vm-auto-start-stop-solution,
 vm-backup,claranet,3270,azurerm,https://github.com/claranet/terraform-azurerm-vm-backup,Terraform module to enable Azure Backup policy on Azure VM
 vm-backup,decensas,19532,azurerm,https://github.com/decensas/terraform-azurerm-vm-backup,Terraform module for deploying VM backup.
 vm-bootstrap,patrick-sullivan-dev,35022,proxmox,https://github.com/patrick-sullivan-dev/terraform-proxmox-vm-bootstrap,Terraform module for easily bootstrapping Proxmox VE virtual machines with cloud-init.
@@ -24475,6 +24493,7 @@ vpc-endpoint,libre-devops,36298,aws,https://github.com/libre-devops/terraform-aw
 vpc-endpoint-gateway,aws-terraform-module,26990,aws,https://github.com/aws-terraform-module/terraform-aws-vpc-endpoint-gateway,
 vpc-endpoint-gateway,mrnim94,26289,aws,https://github.com/mrnim94/terraform-aws-vpc-endpoint-gateway,
 vpc-endpoint-service,justtrackio,20526,aws,https://github.com/justtrackio/terraform-aws-vpc-endpoint-service,Terraform module which creates a vpc endpoint service
+vpc-endpoint-service,libre-devops,36321,aws,https://github.com/libre-devops/terraform-aws-vpc-endpoint-service,
 vpc-endpoints,andyscott1547,16089,aws,https://github.com/andyscott1547/terraform-aws-vpc-endpoints,Terraform module to create VPC endpoints for supported services.
 vpc-endpoints,boldlink,20695,aws,https://github.com/boldlink/terraform-aws-vpc-endpoints,Terraform registry repository for AWS VPC Endpoints module
 vpc-endpoints,c0x12c,29295,aws,https://github.com/c0x12c/terraform-aws-vpc-endpoints,
@@ -25174,7 +25193,9 @@ wordpress,terraform-alicloud-modules,4124,alicloud,https://github.com/alibabaclo
 wordpress-2-tier,turanmehmet,7803,aws,https://github.com/turanmehmet/terraform-aws-wordpress-2-tier,Intallation wordpress server with 2 tier application
 wordpress-beanstalk,bitcot,11051,aws,https://github.com/bitcot/terraform-aws-wordpress-beanstalk,
 wordpress-cloud-run,ebdmuir,12401,google,https://github.com/the-ebdm/terraform-google-wordpress-cloud-run,Cloud Run Wordpress Terraform module
+wordpress-ec2,joegarb,36331,aws,https://github.com/joegarb/terraform-aws-wordpress-ec2,
 wordpress-ecs,atpoirie,7814,aws,https://github.com/atpoirie/terraform-aws-wordpress-ecs,Wordpress on AWS using ECS Fargate
+wordpress-fargate,joegarb,36330,aws,https://github.com/joegarb/terraform-aws-wordpress-fargate,
 wordpress-ha,yurymkomarov,4801,aws,https://github.com/yurymkomarov/terraform-aws-wordpress-ha,Terraform AWS configuration for WordPress HA cluster
 wordpress-mariadb,mustafatok2016,5839,aws,https://github.com/tokmustafa/terraform-aws-wordpress-mariadb,
 wordpress-on-lambda-efs,KotobaMedia,5329,aws,https://github.com/KotobaMedia/terraform-aws-wordpress-on-lambda-efs,"A Terraform module for running WordPress on AWS Lambda, using EFS for the application directory."
@@ -25381,7 +25402,6 @@ wrapper-vpc,gocloudLa,30089,aws,https://github.com/gocloudLa/terraform-aws-wrapp
 wrapper-vpn,gocloudLa,32772,aws,https://github.com/gocloudLa/terraform-aws-wrapper-vpn,
 wrapper-waf,gocloudLa,30124,aws,https://github.com/gocloudLa/terraform-aws-wrapper-waf,
 wrappers,harrisonfang,27242,google,https://github.com/harrisonfang/terraform-google-wrappers,
-wsus-client,kfrlabs,35761,windows,https://github.com/kfrlabs/terraform-windows-wsus-client,
 wwi-demos,data-platform-hq,22199,azurerm,https://github.com/data-platform-hq/terraform-azurerm-wwi-demos,Terraform module for creation Azure WWI Demo and it's components creation
 x-account-az-mapping,MagusDevOps,8253,aws,https://github.com/foxvalleyops/terraform-aws-x-account-az-mapping,
 x402-edge,ql4b,35366,aws,https://github.com/ql4b/terraform-aws-x402-edge,
